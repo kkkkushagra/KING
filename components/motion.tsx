@@ -1,18 +1,8 @@
 'use client'
 
 import { useEffect } from 'react'
-import { useRouter } from 'next/navigation'
 
 export function Motion() {
-  const router = useRouter()
-  useEffect(() => {
-    const update = () => {
-      if (document.visibilityState === 'visible') router.refresh()
-    }
-    const interval = setInterval(update, 12 * 60 * 1000)
-    return () => clearInterval(interval)
-  }, [router])
-
   useEffect(() => {
     const reduced = matchMedia('(prefers-reduced-motion: reduce)')
     const desktop = matchMedia('(hover: hover) and (pointer: fine)')

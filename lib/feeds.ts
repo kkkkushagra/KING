@@ -1,31 +1,10 @@
 import Parser from 'rss-parser'
-import { unstable_cache } from 'next/cache'
 import { day, movie, trailerAt, youtubeId, youtubeWatch, type Update, type Video, type VideoType } from '@/lib/movie'
 
-export const feedTag = 'king-content'
-const feedRevalidate = 720
 const maxUpdates = 12
 const parser = new Parser<Record<string, unknown>, { videoId?: string; source?: string | { _?: string } }>({
   customFields: { item: [['yt:videoId', 'videoId'], 'source'] },
 })
-type Snapshot<T> = { items: T[]; checkedAt: string }
-
-function cachedFeed<T>(key: string, read: () => Promise<T[]>, revalidate = feedRevalidate) {
-  let lastGood: Snapshot<T> | undefined
-  const readCached = unstable_cache(async () => ({
-    items: await read(), checkedAt: new Date().toISOString(),
-  }), [feedTag, key], { revalidate, tags: [feedTag] })
-
-  return async () => {
-    try {
-      lastGood = await readCached()
-      return lastGood
-    } catch (error) {
-      console.warn('KING feed unavailable (' + key + '): ' + (error instanceof Error ? error.message : String(error)))
-      return lastGood
-    }
-  }
-}
 
 async function response(url: string) {
   const result = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(4500) })
@@ -63,13 +42,20 @@ function classifyVideo(id: string | undefined, title: string | undefined, date: 
   return { id, title, date, type, channel }
 }
 
-const youtubeFeeds = movie.channels.map(({ id, name }) => cachedFeed(id, async () => {
-  const feed = await parser.parseString(await (await response('https://www.youtube.com/feeds/videos.xml?channel_id=' + id)).text())
+export async function readYouTube(channel: (typeof movie.channels)[number]) {
+  const raw = await (await response('https://www.youtube.com/feeds/videos.xml?channel_id=' + channel.id)).text()
+  // Atom summaries and media metadata are unused. Keep the small set of fields we display.
+  if (!/<feed\b/.test(raw)) throw new Error('YouTube did not return an Atom feed')
+  const entries = Array.from(raw.matchAll(/<entry>([\s\S]*?)<\/entry>/g), ([, entry]) => {
+    const fields = entry.match(/<(yt:videoId|title|published)(?:\s[^>]*)?>[\s\S]*?<\/\1>/g) ?? []
+    return '<entry>' + fields.join('') + '</entry>'
+  })
+  const feed = await parser.parseString('<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtube.com/xml/schemas/2015">' + entries.join('') + '</feed>')
   return feed.items.flatMap((item) => {
-    const video = classifyVideo(item.videoId || youtubeId(item.link || ''), item.title, item.isoDate || item.pubDate, name)
+    const video = classifyVideo(item.videoId, item.title, item.isoDate || item.pubDate, channel.name)
     return video ? [video] : []
   })
-}))
+}
 
 type SearchResult = {
   items?: {
@@ -77,9 +63,7 @@ type SearchResult = {
     snippet?: { title: string; publishedAt: string; channelTitle: string; liveBroadcastContent: string }
   }[]
 }
-const youtubeSearchFeeds = movie.channels.map(({ id }) => cachedFeed(id + '-search', async () => {
-  const key = process.env.YOUTUBE_API_KEY
-  if (!key) return []
+export async function readYouTubeSearch(id: string, key: string) {
   const url = new URL('https://www.googleapis.com/youtube/v3/search')
   for (const [name, value] of Object.entries({
     key, channelId: id, q: 'King', part: 'snippet', type: 'video', order: 'date', maxResults: '25',
@@ -91,14 +75,21 @@ const youtubeSearchFeeds = movie.channels.map(({ id }) => cachedFeed(id + '-sear
     const video = classifyVideo(entry?.videoId, snippet.title, snippet.publishedAt, snippet.channelTitle)
     return video ? [video] : []
   })
-}, 3600))
+}
 
-const readNews = cachedFeed('news', async () => {
+export async function readNews() {
   const newsUrl = new URL('https://news.google.com/rss/search')
   for (const [key, value] of Object.entries({ q: movie.newsQuery, hl: 'en-IN', gl: 'IN', ceid: 'IN:en' })) {
     newsUrl.searchParams.set(key, value)
   }
-  const feed = await parser.parseString(await (await response(newsUrl.href)).text())
+  const raw = await (await response(newsUrl.href)).text()
+  if (!/<rss\b/.test(raw)) throw new Error('Google News did not return an RSS feed')
+  // Descriptions contain HTML and account for most of this feed's size.
+  const entries = Array.from(raw.matchAll(/<item>([\s\S]*?)<\/item>/g)).slice(0, 40).map(([, item]) => {
+    const fields = item.match(/<(title|link|pubDate|source)(?:\s[^>]*)?>[\s\S]*?<\/\1>/g) ?? []
+    return '<item>' + fields.join('') + '</item>'
+  })
+  const feed = await parser.parseString('<rss version="2.0"><channel>' + entries.join('') + '</channel></rss>')
   return feed.items.flatMap((item) => {
     const date = item.isoDate || item.pubDate
     const url = item.link
@@ -111,7 +102,7 @@ const readNews = cachedFeed('news', async () => {
       || !/\b(shah rukh khan|srk|siddharth anand|suhana khan)\b/.test(normalized)) return []
     return [{ date, title, source, url }]
   })
-})
+}
 
 function timelineEvent(title: string) {
   const text = normalize(title)
@@ -151,19 +142,14 @@ function mergeUpdates(news: Update[], videos: Video[], now: number) {
   }).slice(0, Math.max(maxUpdates, movie.updates.length)).sort(latestFirst)
 }
 
-export async function getContent(now = Date.now()) {
-  const [news, ...official] = await Promise.all([
-    readNews(),
-    ...youtubeFeeds.map((read) => read()),
-    ...(process.env.YOUTUBE_API_KEY ? youtubeSearchFeeds.map((read) => read()) : []),
-  ])
+export function getContent(discoveredVideos: Video[] = [], news: Update[] = [], now = Date.now()) {
   const trailerOverride = youtubeId(movie.trailerUrl)
   const pinned = movie.videos
     .map((video) => video.type === 'Trailer' && !video.id && trailerOverride
       ? { ...video, id: trailerOverride, channel: movie.channels[0]?.name }
       : video)
     .filter((video) => !isExcludedVideo(video.title, video.id))
-  const discovered = official.flatMap((snapshot) => snapshot?.items ?? []).filter((video) =>
+  const discovered = discoveredVideos.filter((video) =>
     !isExcludedVideo(video.title, video.id) && Date.parse(video.date) <= now
       && (video.type !== 'Trailer' || now >= trailerAt))
   const byId = new Map<string, Video>()
@@ -182,12 +168,9 @@ export async function getContent(now = Date.now()) {
     .filter((video): video is Video => !!video)
     .filter((video, index, all) => all.findIndex((other) => video.id ? other.id === video.id : other.title === video.title) === index)
     .filter((video) => !trailer || video.type !== 'Trailer' || !!video.id)
-  const checkedAt = [news, ...official].flatMap((result) => result ? [result.checkedAt] : []).sort().at(-1)
-
   return {
     videos,
-    updates: mergeUpdates(news?.items ?? [], published, now),
+    updates: mergeUpdates(news, published, now),
     trailerUrl: trailer?.id ? youtubeWatch(trailer.id) : undefined,
-    checkedAt,
   }
 }

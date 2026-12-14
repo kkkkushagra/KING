@@ -1,7 +1,5 @@
 import { createHash } from 'node:crypto'
-import { unstable_cache } from 'next/cache'
 import { parse } from 'node-html-parser'
-import { feedTag } from '@/lib/feeds'
 import type { Artwork } from '@/lib/library'
 import { movie } from '@/lib/movie'
 
@@ -20,7 +18,10 @@ function studioImageUrl(value: string | undefined) {
 }
 
 export function readStudioGallery(html: string): Artwork[] {
-  const page = parse(html)
+  // The movie section is before the site's related movies and footer.
+  const start = html.indexOf('class="movies-inner"')
+  const end = html.indexOf('class="movies-inner-related"', start)
+  const page = parse(start < 0 ? html : '<div ' + html.slice(start, end < 0 ? undefined : end))
   const movieSection = page.querySelector('.movies-inner')
   if (movieSection?.querySelector('h1')?.text.trim().toUpperCase() !== movie.title) {
     throw new Error('Could not find the KING movie section on the studio site')
@@ -77,19 +78,8 @@ export function readStudioGallery(html: string): Artwork[] {
     .slice(0, 40).map(({ artwork }) => artwork)
 }
 
-const readCachedGallery = unstable_cache(async () => {
+export async function fetchStudioGallery() {
   const result = await fetch(movie.officialUrl, { cache: 'no-store', signal: AbortSignal.timeout(4500) })
   if (!result.ok) throw new Error('Studio gallery returned HTTP ' + result.status)
   return readStudioGallery(await result.text())
-}, ['king-studio-gallery'], { revalidate: 720, tags: [feedTag] })
-
-let lastGallery: Artwork[] = []
-
-export async function getStudioGallery() {
-  try {
-    lastGallery = await readCachedGallery()
-  } catch (error) {
-    console.warn('KING studio gallery unavailable:', error instanceof Error ? error.message : error)
-  }
-  return lastGallery
 }

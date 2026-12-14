@@ -1,9 +1,8 @@
 'use client'
 
 import { CalendarDays, Play, Ticket } from 'lucide-react'
-import Image from 'next/image'
 import { useEffect, useState } from 'react'
-import portrait from '@/Library/main2.png'
+import portrait from '@/generated/hero.json'
 import {
   day, filmDate, hour, movie, releaseAt, releaseProgress, releaseState, trailerAt, youtubeSearch,
 } from '@/lib/movie'
@@ -74,13 +73,15 @@ export function Hero({ trailerUrl }: { trailerUrl?: string }) {
         <div className="hero-scene">
           <div className="scene-atmosphere" aria-hidden>
             <div className="hero-portrait">
-              <Image
-                src={portrait}
-                alt=""
-                fill
-                preload
-                sizes="(max-width: 680px) 95vw, (max-width: 900px) 50vw, (max-width: 1500px) 57vw, 860px"
-              />
+              <picture>
+                <img
+                  src={portrait.src}
+                  srcSet={portrait.srcSet}
+                  sizes="(max-width: 680px) 95vw, (max-width: 900px) 50vw, (max-width: 1500px) 57vw, 860px"
+                  alt=""
+                  fetchPriority="high"
+                />
+              </picture>
             </div>
           </div>
           <div className="hero-billing micro">

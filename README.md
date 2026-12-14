@@ -30,11 +30,10 @@ Run `npm run library` before standalone typechecking on a fresh checkout.
 
 ## Deploy on Cloudflare Workers
 
-The OpenNext configuration uses Workers Static Assets, the Images binding, R2 for its cache and Durable Objects for revalidation. Enable R2 on your Cloudflare account and create the cache bucket once.
+Use the **Workers Free** plan with the existing Worker named `king-fan-site`. The production configuration uses the built-in Static Assets binding and one free Workers KV namespace bound as `KING_CONTENT`. Wrangler can provision the namespace automatically on the first deploy. If automatic provisioning is unavailable in your account, create a KV namespace in the dashboard and add its ID to the `KING_CONTENT` entry in `wrangler.jsonc`. Keep the Worker and its self-reference service names in sync. [Wrangler binding provisioning](https://developers.cloudflare.com/workers/wrangler/configuration/#automatic-provisioning)
 
 ```powershell
 npx wrangler login
-npx wrangler r2 bucket create king-fan-site-cache
 ```
 
 For a **Git deployment**, push the project, including `Library/`, `content/` and the lockfile. Connect the repository to a Worker in the Cloudflare dashboard and use these settings.
@@ -42,6 +41,7 @@ For a **Git deployment**, push the project, including `Library/`, `content/` and
 | Setting | Value |
 | --- | --- |
 | Root directory | Repository root |
+| Worker name | `king-fan-site` |
 | Build command | `npm run build:cloudflare` |
 | Deploy command | `npx opennextjs-cloudflare deploy` |
 | Build and runtime variable | `SITE_URL` set to your public production origin |
@@ -50,6 +50,13 @@ For a **CLI deployment**, set `SITE_URL` in `.env.production.local` for the buil
 
 Run `npm run preview:cloudflare` to test the Worker locally. Use Cloudflare’s Linux build environment or WSL if OpenNext encounters a Windows build issue. Optional secrets `REFRESH_SECRET` and `YOUTUBE_API_KEY` can be set in the Worker’s Secrets settings or with `npx wrangler secret put <NAME>`. The public feeds work without a YouTube API key.
 
-Local `Library/` additions reach Cloudflare on the next deploy. Studio images and the YouTube and news feeds refresh independently. Check your account’s R2 and Images allowances when enabling those products. [Cloudflare OpenNext guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/opennext/) · [Images pricing](https://developers.cloudflare.com/images/pricing/)
+### How production caching works
+
+- The homepage is pre-rendered at build time from the committed content and gallery manifests. Workers Static Assets serves the site files, pre-generated responsive hero WebPs, gallery previews and full-resolution downloads. The homepage does not wait for an external feed.
+- Cron refreshes one source at a time. News, the official Studio gallery, and each YouTube RSS channel are checked every 15 minutes. The optional YouTube Data API searches run hourly. Each successful fetch writes one compact KV record. A failed fetch leaves that source’s previous record in place.
+- After the page renders, `/api/content` reads the live records and updates Watch, the trailer button, the Studio gallery and the news timeline. The Worker caches the combined response at each edge location for 60 seconds. KV propagation and the response cache can delay visibility of a new record briefly.
+- `/api/refresh` can refresh all sources immediately with the configured bearer secret. Subrequests through the Worker’s self-reference keep the individual parsing jobs separate. Local `Library/` additions still go live on the next deployment.
+
+This deployment leaves Durable Object migration state alone. The old `v1` definition remains in Git history and the Worker still exports both of its classes using the installed OpenNext adapter. The deploy sends no migration, so a fresh Worker creates no Durable Objects and an older Worker’s namespaces are left intact. This Worker does not use those classes or require R2 or Cloudflare Images. [Cloudflare OpenNext guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/opennext/) · [KV Free limits](https://developers.cloudflare.com/kv/platform/limits/)
 
 The previous Vite prototype is preserved locally in `.king-legacy/`.

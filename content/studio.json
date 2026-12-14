@@ -1,0 +1,38 @@
+[
+  {
+    "id": "studio-c21aa39f919a56e1",
+    "width": 1920,
+    "height": 676,
+    "caption": "KING studio banner · Nov 2026",
+    "category": "Studio",
+    "credit": "Red Chillies Entertainment",
+    "src": "https://staticassets.redchillies.com/wp-content/uploads/2026/11/KingTop_1920-x-676-KING.jpg",
+    "full": "https://staticassets.redchillies.com/wp-content/uploads/2026/11/KingTop_1920-x-676-KING.jpg",
+    "original": "/api/library/download/studio-c21aa39f919a56e1",
+    "downloadName": "king-studio-banner-2026-11-3.jpg"
+  },
+  {
+    "id": "studio-792337b105870a27",
+    "width": 1920,
+    "height": 676,
+    "caption": "KING studio artwork · Feb 2026",
+    "category": "Studio",
+    "credit": "Red Chillies Entertainment",
+    "src": "https://staticassets.redchillies.com/wp-content/uploads/2026/02/1920-X-676.jpg",
+    "full": "https://staticassets.redchillies.com/wp-content/uploads/2026/02/1920-X-676.jpg",
+    "original": "/api/library/download/studio-792337b105870a27",
+    "downloadName": "king-studio-artwork-2026-02-2.jpg"
+  },
+  {
+    "id": "studio-a9a9b6a4c12fdac6",
+    "width": 1600,
+    "height": 900,
+    "caption": "KING studio artwork · Nov 2025",
+    "category": "Studio",
+    "credit": "Red Chillies Entertainment",
+    "src": "https://staticassets.redchillies.com/wp-content/uploads/2025/11/1600-X-900.jpg",
+    "full": "https://staticassets.redchillies.com/wp-content/uploads/2025/11/1600-X-900.jpg",
+    "original": "/api/library/download/studio-a9a9b6a4c12fdac6",
+    "downloadName": "king-studio-artwork-2025-11-1.jpg"
+  }
+]

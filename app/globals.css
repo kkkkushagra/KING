@@ -102,7 +102,7 @@ section[id] { scroll-margin-top: 1rem; }
   background: #c12420;
   mask-image: radial-gradient(ellipse 64% 83% at 60% 38%, #000 35%, #000c 57%, transparent 91%);
 }
-.hero-portrait img { object-fit: cover; object-position: center 15%; filter: grayscale(1) contrast(1.12) brightness(.86); mix-blend-mode: luminosity; }
+.hero-portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 15%; filter: grayscale(1) contrast(1.12) brightness(.86); mix-blend-mode: luminosity; }
 .hero-portrait::after { position: absolute; content: ''; inset: 0; background: linear-gradient(180deg, #160304a8 0%, transparent 21%, transparent 46%, #190306c2 88%, #150306); }
 .wordmark-wrap { position: relative; align-self: end; margin: 0 2% clamp(1rem, 7vh, 5.75rem) 0; min-width: 0; }
 .wordmark-art { overflow: visible; display: block; width: 100%; max-height: min(46svh, 34rem); filter: drop-shadow(0 6px 16px #170304c9); pointer-events: none; }

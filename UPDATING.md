@@ -1,6 +1,6 @@
 # How KING stays up to date
 
-The site checks official Red Chillies Entertainment and T-Series YouTube feeds, a Google News feed about the film, and the [official KING artwork gallery](https://www.redchillies.com/movies/king). Feeds use a 12-minute cache. On Cloudflare Workers, a 15-minute scheduled check also runs when the site has no visitors. Studio posters and stills appear under **Library → Studio** when the studio adds them to its public KING gallery or banner. News stories link to their sources, and the footer shows the latest successful news or video feed check.
+The site checks official Red Chillies Entertainment and T-Series YouTube feeds, a Google News feed about the film, and the [official KING artwork gallery](https://www.redchillies.com/movies/king). On Cloudflare, each source is checked every 15 minutes even when the site has no visitors. Successful results go into Workers KV, and the browser loads live content after the page appears. Studio posters and stills appear under **Library → Studio** when the studio publishes them to its KING gallery or banner. News stories link to their sources, and the footer shows the latest successful news or video feed check.
 
 ## The trailer and tickets
 
@@ -42,7 +42,7 @@ To give a caption or credit, put a `credits.json` file in `Library/` using this 
 
 ## Ask the deployed site to refresh
 
-Set `REFRESH_SECRET` under your Cloudflare Worker’s Secrets settings, then make a POST request with that value in an Authorization header. The next visit refreshes the page and the official feeds, including the Studio gallery.
+Set `REFRESH_SECRET` under your Cloudflare Worker’s Secrets settings, then make a POST request with that value in an Authorization header. The Worker refreshes the sources and writes successful updates to KV. The new content appears after the edge cache refreshes and KV updates propagate.
 
 ```powershell
 Invoke-RestMethod -Method Post -Uri 'https://your-domain.example/api/refresh' -Headers @{

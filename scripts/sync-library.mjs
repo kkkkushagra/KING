@@ -42,6 +42,14 @@ function inferCategory(name) {
   return 'All'
 }
 
+async function writeGenerated(filename, value) {
+  const destination = path.join(generated, filename)
+  const payload = JSON.stringify(value, null, 2) + '\n'
+  const existing = await readFile(destination, 'utf8').catch(() => '')
+  if (existing !== payload) await writeFile(destination, payload)
+  return existing !== payload
+}
+
 export async function syncLibrary({ quiet = false } = {}) {
   const [notes, credits, files] = await Promise.all([
     json(path.join(root, 'content', 'library.json')),
@@ -56,6 +64,7 @@ export async function syncLibrary({ quiet = false } = {}) {
   const hasFolders = files.some((parts) => parts.length > 1)
   const manifest = []
   const order = new Map()
+  let hero
   const sorted = files.sort((a, b) => a.join('/').localeCompare(b.join('/')))
   for (const [index, parts] of sorted.entries()) {
     const file = path.join(library, ...parts)
@@ -88,6 +97,16 @@ export async function syncLibrary({ quiet = false } = {}) {
         access(preview).catch(() => oriented.resize({ width: 1200, height: 1500, fit: 'inside', withoutEnlargement: true })
           .webp({ quality: 82 }).toFile(preview)),
       ])
+      if (relative.toLowerCase() === 'main2.png') {
+        const widths = [...new Set([480, 768, 1200].map((size) => Math.min(width, size)))]
+        const variants = await Promise.all(widths.map(async (size) => {
+          const name = 'hero-' + size + '.webp'
+          const target = path.join(assetDirectory, name)
+          await access(target).catch(() => oriented.clone().resize({ width: size }).webp({ quality: 78 }).toFile(target))
+          return { width: size, src: '/archive/' + hash + '/' + name }
+        }))
+        hero = { src: variants.at(-1).src, srcSet: variants.map(({ src, width: size }) => src + ' ' + size + 'w').join(', ') }
+      }
       manifest.push({
         id: hash, caption, category, width, height, downloadName,
         credit: credit.credit || note.credit || '',
@@ -102,11 +121,9 @@ export async function syncLibrary({ quiet = false } = {}) {
   }
   manifest.sort((a, b) => (order.get(a.id) ?? Infinity) - (order.get(b.id) ?? Infinity)
     || a.caption.localeCompare(b.caption))
-  const manifestPath = path.join(generated, 'library.json')
-  const payload = JSON.stringify(manifest, null, 2) + '\n'
-  const existing = await readFile(manifestPath, 'utf8').catch(() => '')
-  if (existing !== payload) await writeFile(manifestPath, payload)
-  if (!quiet || existing !== payload) console.log('Indexed ' + manifest.length + ' KING library images')
+  if (!hero) throw new Error('Could not prepare the hero image from Library/main2.png')
+  const [changed] = await Promise.all([writeGenerated('library.json', manifest), writeGenerated('hero.json', hero)])
+  if (!quiet || changed) console.log('Indexed ' + manifest.length + ' KING library images')
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) await syncLibrary()

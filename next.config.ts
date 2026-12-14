@@ -6,10 +6,7 @@ const config: NextConfig = {
   devIndicators: false,
   experimental: { agentUpgrade: false },
   images: {
-    remotePatterns: [
-      { protocol: 'https', hostname: 'i.ytimg.com', pathname: '/vi/**' },
-      { protocol: 'https', hostname: 'staticassets.redchillies.com', pathname: '/wp-content/uploads/**', search: '' },
-    ],
+    unoptimized: true,
   },
 }
 

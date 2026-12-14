@@ -1,21 +1,13 @@
-import { Hero } from '@/components/hero'
-import { Film, Updates, Watch } from '@/components/film-sections'
-import { Gallery } from '@/components/gallery'
+import { LastUpdated, LiveContentProvider, LiveHero, LiveSections } from '@/components/live-content'
+import { Film } from '@/components/film-sections'
 import { Motion } from '@/components/motion'
 import { ShareButton } from '@/components/share'
-import { getContent } from '@/lib/feeds'
 import { artwork } from '@/lib/library'
-import { getStudioGallery } from '@/lib/studio-library'
-import { filmDate, movie } from '@/lib/movie'
+import { buildLiveContent } from '@/lib/live-content'
+import { movie } from '@/lib/movie'
 import { siteUrl } from '@/lib/site'
 
-export const revalidate = 720
-
-export default async function Home() {
-  const [{ videos, updates, trailerUrl, checkedAt }, studioArtwork] = await Promise.all([
-    getContent(), getStudioGallery(),
-  ])
-  const latestUpdate = checkedAt || updates[0]?.date || movie.announcement
+export default function Home() {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Movie',
@@ -30,7 +22,7 @@ export default async function Home() {
     image: new URL('/opengraph-image', siteUrl).href,
   }
   return (
-    <>
+    <LiveContentProvider initial={buildLiveContent()}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
       <a href="#main" className="skip-link">Skip to content</a>
       <header className="site-header" id="top">
@@ -43,14 +35,11 @@ export default async function Home() {
         </div>
       </header>
       <main id="main">
-        <Hero trailerUrl={trailerUrl} />
+        <LiveHero />
         <div className="marquee" aria-hidden="true">
           {[0, 1].map((group) => <div className="marquee-segment" key={group}>{[...movie.marquee, ...movie.marquee].map((line, index) => <span key={index}>{line}<i /></span>)}</div>)}
         </div>
-        <Watch videos={videos} />
-        <Film />
-        <Gallery images={[...artwork, ...studioArtwork]} />
-        <Updates updates={updates} />
+        <LiveSections artwork={artwork}><Film /></LiveSections>
       </main>
       <footer className="site-footer">
         <div className="frame">
@@ -66,14 +55,12 @@ export default async function Home() {
           </div>
           <div className="footer-wordmark" aria-hidden="true">{movie.title}</div>
           <div className="footer-bottom micro">
-            <span>Last updated <time dateTime={latestUpdate}>{checkedAt
-              ? filmDate(latestUpdate, { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' IST'
-              : filmDate(latestUpdate)}</time></span>
+            <LastUpdated />
             <a href="#top">Back to top</a>
           </div>
         </div>
       </footer>
       <Motion />
-    </>
+    </LiveContentProvider>
   )
 }

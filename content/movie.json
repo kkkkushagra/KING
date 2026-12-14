@@ -1,0 +1,274 @@
+{
+  "title": "KING",
+  "creator": {
+    "handle": "@rxjeditx",
+    "url": "https://www.instagram.com/rxjeditx/"
+  },
+  "release": "2026-12-24T00:00:00+05:30",
+  "announcement": "2025-11-02T00:00:00+05:30",
+  "trailerDate": "2026-12-15T12:15:00+05:30",
+  "timezone": "Asia/Kolkata",
+  "tagline": "The King arrives.",
+  "star": "Shah Rukh Khan",
+  "director": "Siddharth Anand",
+  "genre": "Action thriller",
+  "language": "Hindi",
+  "synopsis": {
+    "text": "A seasoned assassin takes a young protégée under his wing. As she’s drawn into the criminal underworld, the pair are pushed to their limits to survive.",
+    "reported": true,
+    "source": "https://cinepals.ae/movie/king"
+  },
+  "ticketUrl": "",
+  "trailerUrl": "",
+  "excludedVideoIds": ["p6ntJ1C2_co"],
+  "officialUrl": "https://www.redchillies.com/movies/king",
+  "searchQuery": "KING Shah Rukh Khan Siddharth Anand",
+  "newsQuery": "\"KING\" \"Shah Rukh Khan\" (Siddharth Anand OR Suhana Khan OR trailer OR T-Series)",
+  "channels": [
+    {
+      "name": "Red Chillies Entertainment",
+      "id": "UCjJKg01HAP01xCLVhDmnLhw",
+      "url": "https://www.youtube.com/@RedChilliesEntertainment"
+    },
+    {
+      "name": "T-Series",
+      "id": "UCq-Fj5jknLsUf-MWSy4_brA",
+      "url": "https://www.youtube.com/@tseries"
+    }
+  ],
+  "milestones": [
+    {
+      "label": "Teaser",
+      "date": "2026-01-24T00:00:00+05:30"
+    },
+    {
+      "label": "Songs",
+      "date": "2026-11-02T00:00:00+05:30"
+    },
+    {
+      "label": "Trailer",
+      "date": "2026-12-15T12:15:00+05:30"
+    }
+  ],
+  "marquee": [
+    "Darr nahi, dehshat hoon",
+    "Qatil nahi, aashiq hoon"
+  ],
+  "facts": [
+    {
+      "label": "Director",
+      "value": "Siddharth Anand",
+      "source": "https://www.redchillies.com/movies/king"
+    },
+    {
+      "label": "Story",
+      "value": "Siddharth Anand, Sujoy Ghosh",
+      "reported": true,
+      "source": "https://www.filmibeat.com/bollywood/movies/king/cast-crew.html"
+    },
+    {
+      "label": "Dialogues",
+      "value": "Abbas Tyrewala",
+      "reported": true,
+      "source": "https://pro.imdb.com/title/tt28228084/cast"
+    },
+    {
+      "label": "Songs",
+      "value": "Sachin–Jigar",
+      "source": "https://www.youtube.com/watch?v=BPZkZpGMpXA"
+    },
+    {
+      "label": "Background score",
+      "value": "Sachin–Jigar",
+      "reported": true,
+      "source": "https://www.indiatoday.in/movies/bollywood/story/anirudh-exits-shah-rukh-khans-king-sachin-jigar-take-over-music-duties-3030307-2026-11-02"
+    },
+    {
+      "label": "Title theme",
+      "value": "Anirudh Ravichander",
+      "source": "https://www.youtube.com/watch?v=Z4B68Cmpcg8"
+    },
+    {
+      "label": "Cinematography",
+      "value": "Satchith Paulose",
+      "reported": true,
+      "source": "https://pro.imdb.com/title/tt28228084/cast"
+    },
+    {
+      "label": "Studios",
+      "value": "Red Chillies Entertainment, Marflix Pictures",
+      "source": "https://www.youtube.com/watch?v=M3mfut2RdHk"
+    },
+    {
+      "label": "Language",
+      "value": "Hindi"
+    },
+    {
+      "label": "Genre",
+      "value": "Action thriller"
+    },
+    {
+      "label": "Runtime",
+      "value": "To be announced"
+    },
+    {
+      "label": "Certificate",
+      "value": "To be announced"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Shah Rukh Khan",
+      "role": "King"
+    },
+    {
+      "name": "Suhana Khan"
+    },
+    {
+      "name": "Abhishek Bachchan",
+      "reported": true
+    },
+    {
+      "name": "Deepika Padukone",
+      "reported": true
+    },
+    {
+      "name": "Rani Mukerji",
+      "reported": true
+    },
+    {
+      "name": "Anil Kapoor",
+      "reported": true
+    },
+    {
+      "name": "Jackie Shroff",
+      "reported": true
+    },
+    {
+      "name": "Jaideep Ahlawat",
+      "reported": true
+    },
+    {
+      "name": "Arshad Warsi",
+      "reported": true
+    },
+    {
+      "name": "Raghav Juyal",
+      "reported": true
+    },
+    {
+      "name": "Abhay Verma",
+      "reported": true
+    },
+    {
+      "name": "Saurabh Shukla",
+      "reported": true
+    },
+    {
+      "name": "Akshay Oberoi",
+      "reported": true
+    },
+    {
+      "name": "Karanvir Malhotra",
+      "reported": true
+    }
+  ],
+  "credits": [
+    {
+      "label": "Red Chillies Entertainment",
+      "url": "https://www.redchillies.com/movies/king"
+    },
+    {
+      "label": "T-Series",
+      "url": "https://www.youtube.com/@tseries"
+    },
+    {
+      "label": "Cast and crew sources",
+      "url": "https://pro.imdb.com/title/tt28228084/cast"
+    }
+  ],
+  "videos": [
+    {
+      "type": "Trailer",
+      "title": "Official Trailer",
+      "date": "2026-12-15T12:15:00+05:30"
+    },
+    {
+      "type": "Teaser",
+      "title": "Date Announcement",
+      "id": "M3mfut2RdHk",
+      "date": "2026-01-24T00:00:00+05:30",
+      "credits": "Red Chillies Entertainment"
+    },
+    {
+      "type": "Song",
+      "title": "Tu Mil Jaaye",
+      "id": "BPZkZpGMpXA",
+      "date": "2026-11-02T00:00:00+05:30",
+      "credits": "Arijit Singh, Ed Sheeran, Madhubanti Bagchi · Sachin–Jigar"
+    },
+    {
+      "type": "Song",
+      "title": "Daddy Cool (KING Version)",
+      "id": "2pIRdpQhvpU",
+      "date": "2026-11-27T00:00:00+05:30",
+      "credits": "Arijit Singh, Shilpa Rao, Boney M. · Sachin–Jigar"
+    },
+    {
+      "type": "Song",
+      "title": "They Call Him King",
+      "id": "Z4B68Cmpcg8",
+      "date": "2025-11-14T00:00:00+05:30",
+      "credits": "Anirudh Ravichander · Heisenberg"
+    },
+    {
+      "type": "Teaser",
+      "title": "Title Reveal",
+      "id": "Uu2QK9Z9X5E",
+      "date": "2025-11-02T00:00:00+05:30",
+      "credits": "Red Chillies Entertainment"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-14T21:00:00+05:30",
+      "title": "The official trailer has a new release time",
+      "summary": "Shah Rukh Khan announced a 15 December premiere at 12:15 p.m. IST.",
+      "source": "Bollywood Hungama",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-confirms-king-trailer-release-on-december-15-to-be-out-at-1215-pm/",
+      "event": "trailer schedule"
+    },
+    {
+      "date": "2026-11-27T00:00:00+05:30",
+      "title": "Daddy Cool gets the KING treatment",
+      "summary": "Shah Rukh Khan and Kareena Kapoor Khan reunite in the new music video.",
+      "source": "T-Series",
+      "url": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
+      "event": "daddy cool"
+    },
+    {
+      "date": "2026-11-02T00:00:00+05:30",
+      "title": "Tu Mil Jaaye is out",
+      "summary": "The single brings together Arijit Singh, Ed Sheeran and Madhubanti Bagchi.",
+      "source": "T-Series",
+      "url": "https://www.youtube.com/watch?v=BPZkZpGMpXA",
+      "event": "tu mil jaaye"
+    },
+    {
+      "date": "2026-01-24T00:00:00+05:30",
+      "title": "KING sets its cinema date",
+      "summary": "A new teaser confirms the 24 December theatrical release.",
+      "source": "Red Chillies Entertainment",
+      "url": "https://www.youtube.com/watch?v=M3mfut2RdHk",
+      "event": "release date"
+    },
+    {
+      "date": "2025-11-02T00:00:00+05:30",
+      "title": "The first look at KING",
+      "summary": "The makers unveiled the title and first glimpse on Shah Rukh Khan’s birthday.",
+      "source": "Red Chillies Entertainment",
+      "url": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+      "event": "title reveal"
+    }
+  ]
+}

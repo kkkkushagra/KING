@@ -1,6 +1,6 @@
 import next from './.open-next/worker.js'
 import { canRefresh, downloadStudioArtwork, uncached } from './lib/content-responses.ts'
-import { buildLiveContent, liveSources, refreshSource, scheduledSource, storedStudio } from './lib/live-content.ts'
+import { buildLiveContent, isOlderReport, isSourceActive, liveSources, refreshSource, scheduledSource, storedStudio } from './lib/live-content.ts'
 
 // Preserve the legacy v1 class exports for any older deployed version.
 export { DOQueueHandler, DOShardedTagCache } from './.open-next/worker.js'
@@ -8,9 +8,9 @@ export { DOQueueHandler, DOShardedTagCache } from './.open-next/worker.js'
 const cacheKey = (request) => new Request(new URL('/api/content', request.url))
 
 const saveIn = (env) => async (key, record) => {
-  if (record.booking) {
+  if (record.booking || record.collection) {
     const previous = await env.KING_CONTENT.get(key, 'json')
-    if (previous?.booking && Date.parse(previous.booking.updatedAt) > Date.parse(record.booking.updatedAt)) return
+    if (isOlderReport(previous, record)) return
   }
   await env.KING_CONTENT.put(key, JSON.stringify(record))
 }
@@ -47,7 +47,7 @@ async function manualRefresh(request, env, url) {
   if (!canRefresh(request, env.REFRESH_SECRET)) {
     return Response.json({ error: 'Unauthorized' }, { status: 401, headers: uncached })
   }
-  const sources = liveSources(env.YOUTUBE_API_KEY)
+  const sources = liveSources(env.YOUTUBE_API_KEY).filter((source) => isSourceActive(source))
   const name = url.searchParams.get('source')
   if (name !== null) {
     const source = sources.find(({ key }) => key === name)

@@ -5,11 +5,16 @@ import { Updates, Watch } from '@/components/film-sections'
 import { Gallery } from '@/components/gallery'
 import { Hero } from '@/components/hero'
 import { AdvanceBooking } from '@/components/advance-booking'
+import { BoxOffice } from '@/components/box-office'
 import type { Artwork } from '@/lib/library'
 import type { LiveContent } from '@/lib/live-content'
 import { filmDate, movie } from '@/lib/movie'
 
 const ContentContext = createContext<LiveContent | null>(null)
+
+function newestReport<T extends { updatedAt: string } | null>(next: T | undefined, previous: T): T {
+  return next && (!previous || Date.parse(next.updatedAt) >= Date.parse(previous.updatedAt)) ? next : previous
+}
 
 export function LiveContentProvider({ initial, children }: { initial: LiveContent; children: ReactNode }) {
   const [content, setContent] = useState(initial)
@@ -28,8 +33,12 @@ export function LiveContentProvider({ initial, children }: { initial: LiveConten
           setContent((previous) => ({
             ...next,
             booking: {
-              india: next.booking?.india && Date.parse(next.booking.india.updatedAt) >= Date.parse(previous.booking.india.updatedAt) ? next.booking.india : previous.booking.india,
-              overseas: next.booking?.overseas && Date.parse(next.booking.overseas.updatedAt) >= Date.parse(previous.booking.overseas.updatedAt) ? next.booking.overseas : previous.booking.overseas,
+              india: newestReport(next.booking?.india, previous.booking.india),
+              overseas: newestReport(next.booking?.overseas, previous.booking.overseas),
+            },
+            collection: {
+              summary: newestReport(next.collection?.summary, previous.collection.summary),
+              daily: newestReport(next.collection?.daily, previous.collection.daily),
             },
           }))
         }
@@ -62,11 +71,12 @@ export function LiveHero() {
 }
 
 export function LiveSections({ artwork, children }: { artwork: Artwork[]; children: ReactNode }) {
-  const { videos, updates, studio, booking } = useContent()
+  const { videos, updates, studio, booking, collection } = useContent()
   return (
     <>
       <Watch videos={videos} />
       <AdvanceBooking booking={booking} />
+      <BoxOffice collection={collection} />
       {children}
       <Gallery images={[...artwork, ...studio]} />
       <Updates updates={updates} />

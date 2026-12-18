@@ -12,19 +12,20 @@ const sourceLinks = {
 
 const sourceTime = (date: string) => filmDate(date, { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }) + ' IST'
 
-function ReportTable({ table }: { table: BookingTable }) {
+export function ReportTable({ table, rowHref }: { table: BookingTable; rowHref?: (label: string) => string | undefined }) {
   return (
     <div className="booking-table-card">
       <h4>{table.title}</h4>
       <div className="booking-table-scroll" tabIndex={0} role="region" aria-label={table.title}>
         <table>
           <thead><tr>{table.columns.map((column) => <th key={column} scope="col">{column}</th>)}</tr></thead>
-          <tbody>{table.rows.map((row, index) => (
-            <tr key={`${row[0]}-${index}`} className={/^(all days|total)$/i.test(row[0]) ? 'booking-total-row' : undefined}>
-              <th scope="row">{row[0]}</th>
+          <tbody>{table.rows.map((row, index) => {
+            const href = rowHref?.(row[0])
+            return <tr key={`${row[0]}-${index}`} className={/^(all days|total|week \d+)\b/i.test(row[0]) ? 'booking-total-row' : undefined}>
+              <th scope="row">{href ? <a href={href} target="_blank" rel="noopener noreferrer">{row[0]}</a> : row[0]}</th>
               {row.slice(1).map((cell, i) => <td key={i}>{cell || '—'}</td>)}
             </tr>
-          ))}</tbody>
+          })}</tbody>
         </table>
       </div>
     </div>

@@ -12,7 +12,7 @@
   "star": "Shah Rukh Khan",
   "director": "Siddharth Anand",
   "genre": "Action thriller",
-  "language": "Hindi",
+  "language": "Hindi, Tamil, Telugu",
   "synopsis": {
     "text": "A seasoned assassin takes a young protégée under his wing. As she’s drawn into the criminal underworld, the pair are pushed to their limits to survive.",
     "reported": true,
@@ -62,15 +62,18 @@
     },
     {
       "label": "Story",
-      "value": "Siddharth Anand, Sujoy Ghosh",
-      "reported": true,
-      "source": "https://www.filmibeat.com/bollywood/movies/king/cast-crew.html"
+      "value": "Siddharth Anand",
+      "source": "https://www.bollywoodhungama.com/videos/movie-promos/king-official-hindi-trailer-shah-rukh-khan-siddharth-anand-in-cinemas-24-12-26/"
+    },
+    {
+      "label": "Screenplay",
+      "value": "Sujoy Ghosh, Siddharth Anand, Suresh Nair",
+      "source": "https://www.bollywoodhungama.com/videos/movie-promos/king-official-hindi-trailer-shah-rukh-khan-siddharth-anand-in-cinemas-24-12-26/"
     },
     {
       "label": "Dialogues",
       "value": "Abbas Tyrewala",
-      "reported": true,
-      "source": "https://pro.imdb.com/title/tt28228084/cast"
+      "source": "https://www.bollywoodhungama.com/videos/movie-promos/king-official-hindi-trailer-shah-rukh-khan-siddharth-anand-in-cinemas-24-12-26/"
     },
     {
       "label": "Songs",
@@ -80,8 +83,7 @@
     {
       "label": "Background score",
       "value": "Sachin–Jigar",
-      "reported": true,
-      "source": "https://www.indiatoday.in/movies/bollywood/story/anirudh-exits-shah-rukh-khans-king-sachin-jigar-take-over-music-duties-3030307-2026-11-02"
+      "source": "https://www.bollywoodhungama.com/videos/movie-promos/king-official-hindi-trailer-shah-rukh-khan-siddharth-anand-in-cinemas-24-12-26/"
     },
     {
       "label": "Title theme",
@@ -91,8 +93,7 @@
     {
       "label": "Cinematography",
       "value": "Satchith Paulose",
-      "reported": true,
-      "source": "https://pro.imdb.com/title/tt28228084/cast"
+      "source": "https://www.bollywoodhungama.com/videos/movie-promos/king-official-hindi-trailer-shah-rukh-khan-siddharth-anand-in-cinemas-24-12-26/"
     },
     {
       "label": "Studios",
@@ -101,7 +102,8 @@
     },
     {
       "label": "Language",
-      "value": "Hindi"
+      "value": "Hindi, Tamil, Telugu",
+      "source": "https://in.bookmyshow.com/movies/delhi-ncr/king/ET00455480"
     },
     {
       "label": "Genre",
@@ -109,11 +111,13 @@
     },
     {
       "label": "Runtime",
-      "value": "To be announced"
+      "value": "3h 17m",
+      "source": "https://in.bookmyshow.com/movies/delhi-ncr/king/ET00455480"
     },
     {
       "label": "Certificate",
-      "value": "To be announced"
+      "value": "UA 16+",
+      "source": "https://in.bookmyshow.com/movies/delhi-ncr/king/ET00455480"
     }
   ],
   "cast": [
@@ -125,52 +129,45 @@
       "name": "Suhana Khan"
     },
     {
-      "name": "Abhishek Bachchan",
-      "reported": true
+      "name": "Abhishek Bachchan"
     },
     {
-      "name": "Deepika Padukone",
-      "reported": true
+      "name": "Deepika Padukone"
     },
     {
-      "name": "Rani Mukerji",
-      "reported": true
+      "name": "Rani Mukerji"
     },
     {
-      "name": "Anil Kapoor",
-      "reported": true
+      "name": "Anil Kapoor"
     },
     {
-      "name": "Jackie Shroff",
-      "reported": true
+      "name": "Jackie Shroff"
     },
     {
-      "name": "Jaideep Ahlawat",
-      "reported": true
+      "name": "Jaideep Ahlawat"
     },
     {
-      "name": "Arshad Warsi",
-      "reported": true
+      "name": "Arshad Warsi"
     },
     {
-      "name": "Raghav Juyal",
-      "reported": true
+      "name": "Raghav Juyal"
     },
     {
-      "name": "Abhay Verma",
-      "reported": true
+      "name": "Abhay Verma"
     },
     {
-      "name": "Saurabh Shukla",
-      "reported": true
+      "name": "Kareena Kapoor Khan",
+      "role": "Special appearance"
+    }
+  ],
+  "castSources": [
+    {
+      "label": "BookMyShow",
+      "url": "https://in.bookmyshow.com/movies/delhi-ncr/king/ET00455480"
     },
     {
-      "name": "Akshay Oberoi",
-      "reported": true
-    },
-    {
-      "name": "Karanvir Malhotra",
-      "reported": true
+      "label": "Sacnilk cast report",
+      "url": "https://www.sacnilk.com/news/king-complate-star-cast-shah-rukh-khan-leads-three-generations-of-bollywood-talent-in-one-film"
     }
   ],
   "credits": [
@@ -183,8 +180,16 @@
       "url": "https://www.youtube.com/@tseries"
     },
     {
-      "label": "Cast and crew sources",
-      "url": "https://pro.imdb.com/title/tt28228084/cast"
+      "label": "BookMyShow · cast and tickets",
+      "url": "https://in.bookmyshow.com/movies/delhi-ncr/king/ET00455480"
+    },
+    {
+      "label": "Films Discourse · advance booking",
+      "url": "https://filmsdiscourse.com/advance-booking/?f=king"
+    },
+    {
+      "label": "Sacnilk · box office tracking",
+      "url": "https://www.sacnilk.com/big-release/King_2026"
     }
   ],
   "videos": [

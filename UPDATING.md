@@ -12,6 +12,10 @@ The site checks official Red Chillies Entertainment and T-Series YouTube feeds, 
 
 The Advance Booking section reads public [India](https://filmsdiscourse.com/advance-booking/?f=king) and [overseas](https://filmsdiscourse.com/advance-booking/king-overseas/) reports every 15 minutes. It shows their original data timestamps in IST and retains the last successful report if a source is unavailable. The browser checks for changes every two minutes. Figures come from tracked and estimated sales, with blocked seats labelled separately where reported. The committed `content/advance-booking.json` is the initial saved snapshot.
 
+## Box office collections
+
+The Box Office section automatically activates on the release date in `content/movie.json`. Two scheduled feeds read the [Sacnilk KING hub](https://www.sacnilk.com/big-release/King_2026) and the public daily collection page, whose day number is calculated from the film’s Indian release date. The dashboard shows published India net and gross, overseas and worldwide collections, day-wise and language-wise breakdowns, footfalls, shows and public occupancy or state figures as available. Source links and timestamps appear with the reports. Until Sacnilk publishes a figure, it stays pending. The latest successful source snapshot remains available during outages.
+
 ## Pin an update
 
 Add an entry to the `updates` list in `content/movie.json`. The site places it by date and keeps it when older automatic headlines roll off.

@@ -29,7 +29,7 @@ export default function Home() {
         <div className="frame nav-layout">
           <a className="brand" href="#top" aria-label={movie.title + ' home'}>{movie.title}<i /></a>
           <nav aria-label="Main navigation">
-            <a href="#watch">Watch</a><a href="#booking">Advance Booking</a><a href="#film">The Film</a><a href="#library">Library</a><a href="#updates">Updates</a>
+            <a href="#watch">Watch</a><a href="#booking">Advance Booking</a><a href="#box-office">Box Office</a><a href="#film">The Film</a><a href="#library">Library</a><a href="#updates">Updates</a>
           </nav>
           <ShareButton />
         </div>

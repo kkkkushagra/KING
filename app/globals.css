@@ -263,6 +263,8 @@ section[id] { scroll-margin-top: 1rem; }
 .booking-table-card th:first-child { text-align: left; color: var(--bone); }
 .booking-table-card thead th { color: #d8aba0; background: #2d1011; font-weight: 650; }
 .booking-table-card tbody th { font-weight: 660; }
+.booking-table-card tbody th a { text-decoration: underline; text-underline-offset: .2em; }
+.booking-table-card tbody th a:hover { color: var(--red-text); }
 .booking-table-card tbody td { color: #e4c5b8; }
 .booking-table-card tbody tr:last-child > * { border-bottom: 0; }
 .booking-table-card tbody tr:hover { background: #321012; }
@@ -276,6 +278,16 @@ section[id] { scroll-margin-top: 1rem; }
 .booking-source-note { border-top: 1px solid #63342e; display: flex; justify-content: space-between; flex-wrap: wrap; gap: .6rem 2rem; padding-top: 1rem; }
 .booking-source-note p:first-child { max-width: 48rem; }
 .booking-source-note a { display: inline-flex; align-items: center; gap: .25rem; color: #f3baab; text-decoration: underline; text-underline-offset: .2em; }
+.box-office { background: radial-gradient(ellipse at 5% 12%, #3d0a0b, transparent 65%), #190607; }
+.collection-waiting-dot { background: #e8ad75; box-shadow: 0 0 9px #e8ad7570; }
+.collection-pending { background: #21090b; border: 1px solid #71403a; padding: clamp(1rem, 3vw, 2rem); }
+.collection-pending h3 { color: var(--paper); font: 400 clamp(1.55rem, 3vw, 2.6rem)/1.15 var(--font-anton), Impact, sans-serif; text-transform: uppercase; }
+.collection-pending > p { margin: .7rem 0 1.25rem; color: #d8b9ae; }
+.collection-pending .booking-metrics { margin-bottom: 1rem; }
+.collection-daily { padding-top: clamp(1.5rem, 4vw, 2.5rem); margin-top: clamp(1.5rem, 3vw, 2.5rem); border-top: 1px solid #63342e; }
+.collection-regions { margin-top: 1.3rem; }
+.collection-overseas-time { margin: -.35rem 0 1rem; }
+.collection-source-note { margin-top: 1.4rem; }
 .film { border-block: 1px solid #65322e; background: radial-gradient(ellipse at 14% 32%, #4c0d10, transparent 65%), linear-gradient(120deg, #250709, #150506 95%); }
 .film-facts a { color: #f3cfc3; transition: color .2s; }
 .film-facts a:hover { color: var(--red-text); }
@@ -291,6 +303,8 @@ section[id] { scroll-margin-top: 1rem; }
 .film-facts dd small { margin-left: .55rem; color: #dcb4a9; font-size: .74rem; font-weight: 550; }
 .cast { margin-top: clamp(2.2rem, 5.4vw, 5rem); border-top: 1px solid #a55349; padding-top: 1rem; }
 .cast h3 { font: 400 2.7rem/1 var(--font-anton), Impact, sans-serif; text-transform: uppercase; }
+.cast-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; }
+.cast-sources { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
 .cast ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 1rem; gap: 0 1.35rem; }
 .cast li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .5rem; border-bottom: 1px solid #66312d; padding: .55rem 0; }
 .cast li > span { font-weight: 670; }

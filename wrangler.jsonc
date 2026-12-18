@@ -12,5 +12,5 @@
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "king-fan-site" }],
   "kv_namespaces": [{ "binding": "KING_CONTENT" }],
   // Schedule one source per invocation to keep parsing within the Free CPU budget.
-  "triggers": { "crons": ["0-7,15-20,30-35,45-50 * * * *"] }
+  "triggers": { "crons": ["0-9,15-22,30-37,45-52 * * * *"] }
 }

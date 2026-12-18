@@ -75,7 +75,7 @@ export function Film() {
           </dl>
         </div>
         <div className="cast">
-          <h3>Cast</h3>
+          <div className="cast-heading"><h3>Cast</h3><div className="cast-sources">{movie.castSources.map(({ label, url }) => <a key={url} className="text-link" href={url} target="_blank" rel="noopener noreferrer">{label} <ExternalLink size={13} aria-hidden /></a>)}</div></div>
           <ul>
             {movie.cast.map(({ name, role, reported }) => (
               <li key={name}><span>{name}</span>{role && <small>{role}</small>}{reported && <small>Reported</small>}</li>

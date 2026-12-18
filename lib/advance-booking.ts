@@ -1,4 +1,4 @@
-﻿import { parse } from 'node-html-parser'
+import { blocks, field, plain, tableRows } from './report-html'
 
 export const bookingUrls = {
   india: 'https://filmsdiscourse.com/advance-booking/?f=king',
@@ -18,26 +18,6 @@ export type BookingReport = {
   days: BookingTable
   tables: BookingTable[]
   countries: Country[]
-}
-
-// Extract only the small, known report elements. Parsing the full page (including
-// share controls and seat maps) exceeds the production Worker's CPU budget.
-function plain(html = '') {
-  const text = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
-  return text.includes('&') ? parse(text).text : text
-}
-
-function blocks(html: string, tag: string, className?: string) {
-  const attributes = className ? `[^>]*\\bclass="(?:[^" ]+ )*${className}(?: [^"]*)?"[^>]*` : '[^>]*'
-  return Array.from(html.matchAll(new RegExp(`<${tag}\\b${attributes}>([\\s\\S]*?)<\\/${tag}>`, 'gi')), (match) => match[1])
-}
-
-function field(html: string, tag: string, className?: string) {
-  return plain(blocks(html, tag, className)[0])
-}
-
-function tableRows(html: string) {
-  return blocks(html, 'tr').map((row) => Array.from(row.matchAll(/<(th|td)\b[^>]*>([\s\S]*?)<\/\1>/gi), (match) => plain(match[2])))
 }
 
 function rankedTables(html: string, market: BookingMarket): BookingTable[] {

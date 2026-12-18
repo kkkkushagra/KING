@@ -43,12 +43,16 @@ type Movie = {
   marquee: string[]
   facts: Fact[]
   cast: Cast[]
+  castSources: { label: string; url: string }[]
   credits: { label: string; url: string }[]
   videos: Video[]
   updates: Update[]
 }
 
 export const movie = config as Movie
+export const boxOfficeUrl = 'https://www.sacnilk.com/big-release/King_2026'
+export const worldwideUrl = 'https://www.sacnilk.com/news/King_2026_Box_Office_Collection_Day_Wise_Worldwide'
+export const collectionDayUrl = (day: number) => 'https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_' + day
 export const youtubeWatch = (id: string) => `https://www.youtube.com/watch?v=${id}`
 export const youtubeSearch = (query: string) =>
   `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`

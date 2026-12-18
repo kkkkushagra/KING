@@ -5,8 +5,12 @@ The site checks official Red Chillies Entertainment and T-Series YouTube feeds, 
 ## The trailer and tickets
 
 - The trailer button switches to the official video once the site discovers it. If you want to supply the trailer yourself, paste the published YouTube URL into `trailerUrl` in `content/movie.json`.
-- Paste the ticketing URL into `ticketUrl` when booking opens. On the day after release in India, the hero switches to **Now showing** and uses that link.
+- Set `ticketUrl` to the active ticketing URL. When it is present, the hero and Advance Booking section display a BookMyShow booking button, including before release. Visitors choose their region on BookMyShow.
 - Update `release`, `trailerDate` and any matching entries in `videos` or `milestones` if the schedule changes. Keep the `+05:30` offset. The cinema release is an all-day calendar event.
+
+## Advance booking reports
+
+The Advance Booking section reads public [India](https://filmsdiscourse.com/advance-booking/?f=king) and [overseas](https://filmsdiscourse.com/advance-booking/king-overseas/) reports every 15 minutes. It shows their original data timestamps in IST and retains the last successful report if a source is unavailable. The browser checks for changes every two minutes. Figures come from tracked and estimated sales, with blocked seats labelled separately where reported. The committed `content/advance-booking.json` is the initial saved snapshot.
 
 ## Pin an update
 

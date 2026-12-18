@@ -1,0 +1,2228 @@
+{
+  "india": {
+    "market": "india",
+    "updatedAt": "2026-12-18T23:30:27+05:30",
+    "metrics": [
+      {
+        "label": "Gross · without blocked seats",
+        "value": "₹7.76 Cr"
+      },
+      {
+        "label": "Gross · with blocked seats",
+        "value": "₹10.93 Cr"
+      },
+      {
+        "label": "Nett · without blocked seats",
+        "value": "₹6.58 Cr"
+      },
+      {
+        "label": "Tickets sold",
+        "value": "1,94,087"
+      },
+      {
+        "label": "Avg ticket price",
+        "value": "₹400"
+      },
+      {
+        "label": "Shows",
+        "value": "10,745",
+        "note": "in 250 cities"
+      },
+      {
+        "label": "Occupancy",
+        "value": "9.0%"
+      },
+      {
+        "label": "PVR · INOX · Cinepolis",
+        "value": "1,00,460",
+        "note": "tickets, 52% of all · ₹5.05 Cr gross ₹4.28 Cr nett"
+      }
+    ],
+    "days": {
+      "title": "Advance by show date",
+      "columns": [
+        "Day",
+        "Date",
+        "Gross",
+        "With blocked seats",
+        "Nett",
+        "Tickets",
+        "Shows",
+        "Occupancy",
+        "Status"
+      ],
+      "rows": [
+        [
+          "Day 1",
+          "Thu, 24 Dec",
+          "₹5.57 Cr",
+          "₹7.29 Cr",
+          "₹4.72 Cr",
+          "1,38,483",
+          "6,039",
+          "11.1%",
+          "Tracking"
+        ],
+        [
+          "Day 2",
+          "Fri, 25 Dec",
+          "₹2.19 Cr",
+          "₹3.63 Cr",
+          "₹1.86 Cr",
+          "55,604",
+          "4,706",
+          "6.2%",
+          "Tracking"
+        ],
+        [
+          "All days",
+          "",
+          "₹7.76 Cr",
+          "₹10.93 Cr",
+          "₹6.58 Cr",
+          "1,94,087",
+          "10,745",
+          "9.0%",
+          ""
+        ]
+      ]
+    },
+    "tables": [
+      {
+        "title": "Top 10 cities by tickets sold",
+        "columns": [
+          "Market",
+          "Tickets",
+          "Gross",
+          "Shows",
+          "Occupancy"
+        ],
+        "rows": [
+          [
+            "Hyderabad",
+            "25,266",
+            "₹57.06 lakh",
+            "209",
+            "43.0%"
+          ],
+          [
+            "Kolkata",
+            "20,336",
+            "₹90.84 lakh",
+            "247",
+            "32.8%"
+          ],
+          [
+            "Delhi-NCR",
+            "18,840",
+            "₹1.20 Cr",
+            "1,669",
+            "6.3%"
+          ],
+          [
+            "Bengaluru",
+            "17,430",
+            "₹81.12 lakh",
+            "355",
+            "19.9%"
+          ],
+          [
+            "Mumbai",
+            "17,028",
+            "₹91.56 lakh",
+            "1,128",
+            "7.1%"
+          ],
+          [
+            "Jaipur",
+            "6,051",
+            "₹27.20 lakh",
+            "263",
+            "8.4%"
+          ],
+          [
+            "Jodhpur",
+            "5,563",
+            "₹13.47 lakh",
+            "67",
+            "26.9%"
+          ],
+          [
+            "Ahmedabad",
+            "5,428",
+            "₹23.60 lakh",
+            "693",
+            "5.3%"
+          ],
+          [
+            "Meerut",
+            "4,406",
+            "₹11.81 lakh",
+            "27",
+            "59.6%"
+          ],
+          [
+            "Pune",
+            "4,104",
+            "₹19.63 lakh",
+            "493",
+            "4.6%"
+          ]
+        ]
+      },
+      {
+        "title": "Top 10 states by tickets sold",
+        "columns": [
+          "Market",
+          "Tickets",
+          "Gross",
+          "Shows",
+          "Occupancy"
+        ],
+        "rows": [
+          [
+            "Maharashtra",
+            "29,365",
+            "₹1.47 Cr",
+            "2,171",
+            "6.7%"
+          ],
+          [
+            "Telangana",
+            "25,284",
+            "₹57.12 lakh",
+            "217",
+            "41.6%"
+          ],
+          [
+            "West Bengal",
+            "22,824",
+            "₹99.07 lakh",
+            "341",
+            "28.1%"
+          ],
+          [
+            "Karnataka",
+            "19,322",
+            "₹87.86 lakh",
+            "454",
+            "16.8%"
+          ],
+          [
+            "Delhi",
+            "18,840",
+            "₹1.20 Cr",
+            "1,669",
+            "6.3%"
+          ],
+          [
+            "Rajasthan",
+            "16,619",
+            "₹57.69 lakh",
+            "700",
+            "9.6%"
+          ],
+          [
+            "Uttar Pradesh",
+            "16,214",
+            "₹51.46 lakh",
+            "746",
+            "11.6%"
+          ],
+          [
+            "Gujarat",
+            "14,681",
+            "₹55.69 lakh",
+            "1,875",
+            "4.2%"
+          ],
+          [
+            "Madhya Pradesh",
+            "4,573",
+            "₹14.59 lakh",
+            "610",
+            "3.8%"
+          ],
+          [
+            "Assam",
+            "4,288",
+            "₹15.42 lakh",
+            "158",
+            "16.2%"
+          ]
+        ]
+      },
+      {
+        "title": "By cinema chain",
+        "columns": [
+          "Market",
+          "Tickets",
+          "Gross",
+          "Shows",
+          "Occupancy"
+        ],
+        "rows": [
+          [
+            "PVR",
+            "45,814",
+            "₹2.48 Cr",
+            "2,289",
+            "9.9%"
+          ],
+          [
+            "INOX",
+            "33,413",
+            "₹1.58 Cr",
+            "1,732",
+            "8.7%"
+          ],
+          [
+            "Other",
+            "29,207",
+            "₹77.39 lakh",
+            "651",
+            "22.2%"
+          ],
+          [
+            "Cinepolis",
+            "21,233",
+            "₹99.70 lakh",
+            "1,199",
+            "8.5%"
+          ],
+          [
+            "Rajhans",
+            "7,249",
+            "₹25.58 lakh",
+            "320",
+            "8.9%"
+          ],
+          [
+            "Metro Cinema",
+            "5,740",
+            "₹8.16 lakh",
+            "11",
+            "91.9%"
+          ],
+          [
+            "Miraj",
+            "5,363",
+            "₹20.45 lakh",
+            "568",
+            "4.2%"
+          ],
+          [
+            "New Kohinoor Cinema",
+            "4,726",
+            "₹10.39 lakh",
+            "12",
+            "65.7%"
+          ],
+          [
+            "MovieMax",
+            "3,471",
+            "₹16.85 lakh",
+            "350",
+            "4.3%"
+          ],
+          [
+            "GG Cinemas",
+            "3,135",
+            "₹6.52 lakh",
+            "8",
+            "90.5%"
+          ]
+        ]
+      },
+      {
+        "title": "By language",
+        "columns": [
+          "Market",
+          "Tickets",
+          "Gross",
+          "Shows",
+          "Occupancy"
+        ],
+        "rows": [
+          [
+            "Hindi",
+            "1,93,785",
+            "₹7.76 Cr",
+            "10,726",
+            "9.0%"
+          ],
+          [
+            "Tamil",
+            "243",
+            "₹40,197",
+            "11",
+            "11.3%"
+          ],
+          [
+            "Telugu",
+            "59",
+            "₹11,859",
+            "8",
+            "6.7%"
+          ]
+        ]
+      },
+      {
+        "title": "By format",
+        "columns": [
+          "Market",
+          "Tickets",
+          "Gross",
+          "Shows",
+          "Occupancy"
+        ],
+        "rows": [
+          [
+            "2D",
+            "1,56,413",
+            "₹6.38 Cr",
+            "8,851",
+            "8.7%"
+          ],
+          [
+            "2D · Dolby",
+            "37,674",
+            "₹1.38 Cr",
+            "1,894",
+            "10.5%"
+          ]
+        ]
+      }
+    ],
+    "countries": []
+  },
+  "overseas": {
+    "market": "overseas",
+    "updatedAt": "2026-12-18T22:36:44+05:30",
+    "metrics": [
+      {
+        "label": "Overseas gross (USD)",
+        "value": "$1.04M",
+        "note": "Estimated gross · all show dates"
+      },
+      {
+        "label": "Tickets sold",
+        "value": "68,601"
+      },
+      {
+        "label": "Shows",
+        "value": "5,017"
+      },
+      {
+        "label": "Cinemas",
+        "value": "1,024"
+      },
+      {
+        "label": "Tracked markets",
+        "value": "16"
+      }
+    ],
+    "days": {
+      "title": "Advance by show date",
+      "columns": [
+        "Day",
+        "Date",
+        "Gross (US$)",
+        "Tickets",
+        "Shows",
+        "Cinemas",
+        "USA",
+        "UAE",
+        "UK",
+        "Canada",
+        "Others"
+      ],
+      "rows": [
+        [
+          "Premieres",
+          "Wed, 23 Dec",
+          "$238.3K",
+          "16,669",
+          "772",
+          "614",
+          "$198.1K",
+          "—",
+          "—",
+          "$40.2K",
+          "—"
+        ],
+        [
+          "Day 1",
+          "Thu, 24 Dec",
+          "$640.9K",
+          "41,253",
+          "1,971",
+          "709",
+          "$148.4K",
+          "$118.6K",
+          "$128.8K",
+          "$52.2K",
+          "$192.9K"
+        ],
+        [
+          "Day 2",
+          "Fri, 25 Dec",
+          "$128.8K",
+          "8,784",
+          "1,128",
+          "336",
+          "$38.7K",
+          "$43.3K",
+          "$1.9K",
+          "$35.3K",
+          "$9.8K"
+        ],
+        [
+          "Day 3",
+          "Sat, 26 Dec",
+          "$13.2K",
+          "944",
+          "536",
+          "221",
+          "$3.7K",
+          "$44",
+          "$2.7K",
+          "$2.8K",
+          "$3.9K"
+        ],
+        [
+          "Day 4",
+          "Sun, 27 Dec",
+          "$12.2K",
+          "859",
+          "504",
+          "214",
+          "$7.9K",
+          "—",
+          "$1.9K",
+          "$1.2K",
+          "$1.2K"
+        ],
+        [
+          "Day 5",
+          "Mon, 28 Dec",
+          "$64",
+          "4",
+          "51",
+          "47",
+          "—",
+          "—",
+          "—",
+          "—",
+          "$64"
+        ],
+        [
+          "Day 6",
+          "Tue, 29 Dec",
+          "$237",
+          "13",
+          "49",
+          "45",
+          "—",
+          "—",
+          "—",
+          "—",
+          "$237"
+        ],
+        [
+          "Day 7",
+          "Wed, 30 Dec",
+          "—",
+          "—",
+          "6",
+          "6",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "All days",
+          "",
+          "$1.03M",
+          "68,526",
+          "5,017",
+          "709",
+          "$396.8K",
+          "$161.9K",
+          "$135.3K",
+          "$131.7K",
+          "$208.0K"
+        ]
+      ]
+    },
+    "tables": [],
+    "countries": [
+      {
+        "name": "USA",
+        "gross": "$396.8K",
+        "tickets": "26,256",
+        "shows": "2,205",
+        "cinemas": "543",
+        "city": "Bellevue, WA",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "AMC",
+                "9,728",
+                "37.1% of USA · 619 shows"
+              ],
+              [
+                "Others",
+                "8,232",
+                "31.4% of USA · 1,056 shows"
+              ],
+              [
+                "Regal",
+                "5,221",
+                "19.9% of USA · 374 shows"
+              ],
+              [
+                "Cinemark",
+                "3,075",
+                "11.7% of USA · 156 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cities by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Bellevue, WA",
+                "470",
+                "1.8% of USA · 12 shows"
+              ],
+              [
+                "Frisco, TX",
+                "365",
+                "1.4% of USA · 9 shows"
+              ],
+              [
+                "Plano, TX",
+                "339",
+                "1.3% of USA · 10 shows"
+              ],
+              [
+                "Johns Creek, GA",
+                "209",
+                "0.8% of USA · 2 shows"
+              ],
+              [
+                "Sugar Land, TX",
+                "191",
+                "0.7% of USA · 14 shows"
+              ],
+              [
+                "New York, NY",
+                "152",
+                "0.6% of USA · 2 shows"
+              ],
+              [
+                "Concord, NC",
+                "150",
+                "0.6% of USA · 6 shows"
+              ],
+              [
+                "New Brunswick, NJ",
+                "143",
+                "0.5% of USA · 1 shows"
+              ],
+              [
+                "Woodridge, IL",
+                "142",
+                "0.5% of USA · 5 shows"
+              ],
+              [
+                "Milpitas, CA",
+                "141",
+                "0.5% of USA · 5 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 theatres by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Cinemark Lincoln Square Cinemas",
+                "433",
+                "Bellevue, WA · Cinemark · 10 shows"
+              ],
+              [
+                "AMC Stonebriar 24",
+                "318",
+                "Frisco, TX · AMC · 7 shows"
+              ],
+              [
+                "Regal Medlock Crossing",
+                "209",
+                "Johns Creek, GA · Regal · 2 shows"
+              ],
+              [
+                "Cinemark West Plano and XD",
+                "197",
+                "Plano, TX · Cinemark · 3 shows"
+              ],
+              [
+                "AMC First Colony 24",
+                "191",
+                "Sugar Land, TX · AMC · 14 shows"
+              ],
+              [
+                "AMC Empire 25",
+                "152",
+                "New York, NY · AMC · 2 shows"
+              ],
+              [
+                "AMC Concord Mills 24",
+                "150",
+                "Concord, NC · AMC · 6 shows"
+              ],
+              [
+                "AMC New Brunswick 18",
+                "143",
+                "New Brunswick, NJ · AMC · 1 shows"
+              ],
+              [
+                "Cinemark @ Seven Bridges & IMAX",
+                "142",
+                "Woodridge, IL · Cinemark · 5 shows"
+              ],
+              [
+                "Century 20 Great Mall and XD",
+                "141",
+                "Milpitas, CA · Cinemark · 5 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "9:03 pm · 18 Dec"
+      },
+      {
+        "name": "UAE",
+        "gross": "$161.9K",
+        "tickets": "8,790",
+        "shows": "899",
+        "cinemas": "48",
+        "city": "Dubai",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "VOX",
+                "6,594",
+                "75.0% of UAE · 486 shows"
+              ],
+              [
+                "Reel",
+                "1,149",
+                "13.1% of UAE · 100 shows"
+              ],
+              [
+                "Roxy",
+                "807",
+                "9.2% of UAE · 100 shows"
+              ],
+              [
+                "Star",
+                "240",
+                "2.7% of UAE · 213 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Emirates / cities by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Dubai",
+                "6,913",
+                "78.6% of UAE · 494 shows"
+              ],
+              [
+                "Sharjah",
+                "892",
+                "10.1% of UAE · 62 shows"
+              ],
+              [
+                "Abu Dhabi",
+                "580",
+                "6.6% of UAE · 144 shows"
+              ],
+              [
+                "Ajman",
+                "280",
+                "3.2% of UAE · 51 shows"
+              ],
+              [
+                "Ras Al Khaimah",
+                "42",
+                "0.5% of UAE · 11 shows"
+              ],
+              [
+                "Al Ain",
+                "39",
+                "0.4% of UAE · 40 shows"
+              ],
+              [
+                "Umm Al Quwain",
+                "25",
+                "0.3% of UAE · 10 shows"
+              ],
+              [
+                "Fujairah",
+                "15",
+                "0.2% of UAE · 35 shows"
+              ],
+              [
+                "Al Foah -Al Ain",
+                "2",
+                "0.0% of UAE · 8 shows"
+              ],
+              [
+                "Dubai Hills Mall",
+                "1",
+                "0.0% of UAE · 18 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "VOX City Centre Deira",
+                "1,315",
+                "Dubai · VOX · 55 shows"
+              ],
+              [
+                "Reel Dubai Mall",
+                "885",
+                "Dubai · Reel · 58 shows"
+              ],
+              [
+                "VOX Mall of the Emirates",
+                "774",
+                "Dubai · VOX · 44 shows"
+              ],
+              [
+                "VOX MEGAPLEX(Cineplex Grand Hyatt)",
+                "667",
+                "Dubai · VOX · 24 shows"
+              ],
+              [
+                "VOX BurJuman",
+                "643",
+                "Dubai · VOX · 35 shows"
+              ],
+              [
+                "Roxy Dubai Hills Mall",
+                "613",
+                "Dubai · Roxy · 22 shows"
+              ],
+              [
+                "VOX City Centre Mirdif",
+                "609",
+                "Dubai · VOX · 24 shows"
+              ],
+              [
+                "VOX City Centre Sharjah",
+                "464",
+                "Sharjah · VOX · 38 shows"
+              ],
+              [
+                "VOX City Centre Al Zahia",
+                "424",
+                "Sharjah · VOX · 16 shows"
+              ],
+              [
+                "VOX Dubai Festival City Mall",
+                "265",
+                "Dubai · VOX · 28 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "8:59 pm · 18 Dec"
+      },
+      {
+        "name": "UK",
+        "gross": "$135.3K",
+        "tickets": "8,529",
+        "shows": "556",
+        "cinemas": "185",
+        "city": "Other",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Cineworld",
+                "2,863",
+                "33.6% of UK · 128 shows"
+              ],
+              [
+                "Vue",
+                "2,766",
+                "32.4% of UK · 196 shows"
+              ],
+              [
+                "Odeon",
+                "2,251",
+                "26.4% of UK · 107 shows"
+              ],
+              [
+                "Showcase",
+                "649",
+                "7.6% of UK · 125 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Vue Birmingham (Star City)",
+                "323",
+                "Birmingham (Star City) · Vue · 12 shows"
+              ],
+              [
+                "Vue Harrow",
+                "305",
+                "Harrow · Vue · 7 shows"
+              ],
+              [
+                "Greenwich O2",
+                "265",
+                "Greenwich O2 · Cineworld · 5 shows"
+              ],
+              [
+                "Hounslow",
+                "264",
+                "Hounslow · Cineworld · 8 shows"
+              ],
+              [
+                "Vue London - Westfield Stratford",
+                "234",
+                "London - Westfield Stratford · Vue · 13 shows"
+              ],
+              [
+                "Vue Manchester (The Printworks)",
+                "219",
+                "Manchester (The Printworks) · Vue · 8 shows"
+              ],
+              [
+                "Glasgow Quay",
+                "208",
+                "Glasgow Quay · Odeon · 4 shows"
+              ],
+              [
+                "Ilford",
+                "207",
+                "Ilford · Cineworld · 8 shows"
+              ],
+              [
+                "Trafford Centre",
+                "180",
+                "Trafford Centre · Odeon · 6 shows"
+              ],
+              [
+                "Leeds Bradford",
+                "172",
+                "Leeds Bradford · Odeon · 7 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "9:10 pm · 17 Dec"
+      },
+      {
+        "name": "Canada",
+        "gross": "$131.7K",
+        "tickets": "11,502",
+        "shows": "575",
+        "cinemas": "71",
+        "city": "Ontario",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Cineplex",
+                "9,461",
+                "82.3% of Canada · 465 shows"
+              ],
+              [
+                "Landmark",
+                "2,041",
+                "17.7% of Canada · 110 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top cities by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Ontario",
+                "7,388",
+                "64.2% of Canada · 306 shows"
+              ],
+              [
+                "British Columbia",
+                "1,610",
+                "14.0% of Canada · 83 shows"
+              ],
+              [
+                "Alberta",
+                "1,538",
+                "13.4% of Canada · 96 shows"
+              ],
+              [
+                "Quebec",
+                "482",
+                "4.2% of Canada · 17 shows"
+              ],
+              [
+                "Nova Scotia",
+                "175",
+                "1.5% of Canada · 8 shows"
+              ],
+              [
+                "Manitoba",
+                "156",
+                "1.4% of Canada · 41 shows"
+              ],
+              [
+                "Saskatchewan",
+                "153",
+                "1.3% of Canada · 24 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Cineplex Cinemas Courtney Park",
+                "1,316",
+                "Mississauga, Ontario · Cineplex · 26 shows"
+              ],
+              [
+                "Cineplex Cinemas Strawberry Hill",
+                "840",
+                "Surrey, British Columbia · Cineplex · 17 shows"
+              ],
+              [
+                "SilverCity Brampton Cinemas",
+                "760",
+                "Brampton, Ontario · Cineplex · 26 shows"
+              ],
+              [
+                "Cineplex Cinemas Scarborough",
+                "719",
+                "Toronto, Ontario · Cineplex · 16 shows"
+              ],
+              [
+                "Cineplex Cinemas Winston Churchill & VIP",
+                "667",
+                "Oakville, Ontario · Cineplex · 13 shows"
+              ],
+              [
+                "Cineplex Cinemas Yonge-Dundas and VIP",
+                "560",
+                "Toronto, Ontario · Cineplex · 13 shows"
+              ],
+              [
+                "Cineplex Cinemas Mississauga Square One",
+                "553",
+                "Mississauga, Ontario · Cineplex · 7 shows"
+              ],
+              [
+                "Cineplex Cinemas Vaughan",
+                "541",
+                "Vaughan, Ontario · Cineplex · 17 shows"
+              ],
+              [
+                "Landmark Whitby",
+                "500",
+                "Whitby, Ontario · Landmark · 14 shows"
+              ],
+              [
+                "Cinéma Cineplex Forum et VIP",
+                "463",
+                "Montréal, Quebec · Cineplex · 13 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "6:42 pm · 18 Dec"
+      },
+      {
+        "name": "Australia",
+        "gross": "$82.9K",
+        "tickets": "4,733",
+        "shows": "400",
+        "cinemas": "67",
+        "city": "VIC",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "HOYTS",
+                "4,059",
+                "85.8% of Australia · 337 shows"
+              ],
+              [
+                "Village",
+                "673",
+                "14.2% of Australia · 63 shows"
+              ]
+            ]
+          },
+          {
+            "title": "States by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "VIC",
+                "2,019",
+                "42.7% of Australia · 155 shows"
+              ],
+              [
+                "NSW",
+                "1,474",
+                "31.1% of Australia · 97 shows"
+              ],
+              [
+                "WA",
+                "533",
+                "11.3% of Australia · 79 shows"
+              ],
+              [
+                "SA",
+                "326",
+                "6.9% of Australia · 29 shows"
+              ],
+              [
+                "ACT",
+                "203",
+                "4.3% of Australia · 13 shows"
+              ],
+              [
+                "QLD",
+                "107",
+                "2.3% of Australia · 24 shows"
+              ],
+              [
+                "TAS",
+                "70",
+                "1.5% of Australia · 3 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "HOYTS Blacktown",
+                "712",
+                "Blacktown, NSW · HOYTS · 12 shows"
+              ],
+              [
+                "HOYTS Chadstone",
+                "465",
+                "Chadstone, VIC · HOYTS · 16 shows"
+              ],
+              [
+                "HOYTS The District Docklands",
+                "329",
+                "The District Docklands, VIC · HOYTS · 8 shows"
+              ],
+              [
+                "HOYTS Carousel",
+                "242",
+                "Carousel, WA · HOYTS · 18 shows"
+              ],
+              [
+                "HOYTS Bankstown",
+                "162",
+                "Bankstown, NSW · HOYTS · 9 shows"
+              ],
+              [
+                "HOYTS Highpoint",
+                "144",
+                "Highpoint, VIC · HOYTS · 10 shows"
+              ],
+              [
+                "HOYTS Chatswood Westfield",
+                "141",
+                "Chatswood Westfield, NSW · HOYTS · 7 shows"
+              ],
+              [
+                "HOYTS Broadmeadows",
+                "141",
+                "Broadmeadows, VIC · HOYTS · 12 shows"
+              ],
+              [
+                "HOYTS Belconnen",
+                "136",
+                "Belconnen, ACT · HOYTS · 8 shows"
+              ],
+              [
+                "Village Werribee",
+                "134",
+                "Werribee, VIC · Village · 8 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "10:33 pm · 18 Dec"
+      },
+      {
+        "name": "Germany",
+        "gross": "$37.1K",
+        "tickets": "2,417",
+        "shows": "62",
+        "cinemas": "51",
+        "city": "Berlin",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "CinemaxX",
+                "1,415",
+                "58.5% of Germany · 24 shows"
+              ],
+              [
+                "Cineplex",
+                "499",
+                "20.6% of Germany · 16 shows"
+              ],
+              [
+                "Kinopolis",
+                "281",
+                "11.6% of Germany · 9 shows"
+              ],
+              [
+                "Independent",
+                "222",
+                "9.2% of Germany · 12 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top cities by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Berlin",
+                "257",
+                "10.6% of Germany · 6 shows"
+              ],
+              [
+                "Hamburg",
+                "243",
+                "10.1% of Germany · 3 shows"
+              ],
+              [
+                "Essen",
+                "217",
+                "9.0% of Germany · 2 shows"
+              ],
+              [
+                "Offenbach",
+                "175",
+                "7.2% of Germany · 2 shows"
+              ],
+              [
+                "Hannover",
+                "149",
+                "6.2% of Germany · 1 shows"
+              ],
+              [
+                "München",
+                "139",
+                "5.8% of Germany · 4 shows"
+              ],
+              [
+                "Stuttgart SI",
+                "100",
+                "4.1% of Germany · 1 shows"
+              ],
+              [
+                "Sulzbach (Taunus)",
+                "94",
+                "3.9% of Germany · 3 shows"
+              ],
+              [
+                "Bremen",
+                "79",
+                "3.3% of Germany · 1 shows"
+              ],
+              [
+                "Koblenz am Rhein",
+                "62",
+                "2.6% of Germany · 2 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "CinemaxX Essen",
+                "217",
+                "Essen · CinemaxX · 2 shows"
+              ],
+              [
+                "CinemaxX Hamburg-Dammtor",
+                "212",
+                "Hamburg · CinemaxX · 1 shows"
+              ],
+              [
+                "CinemaxX Berlin",
+                "195",
+                "Berlin · CinemaxX · 4 shows"
+              ],
+              [
+                "CinemaxX Offenbach",
+                "175",
+                "Offenbach · CinemaxX · 2 shows"
+              ],
+              [
+                "CinemaxX Hannover",
+                "149",
+                "Hannover · CinemaxX · 1 shows"
+              ],
+              [
+                "CinemaxX Stuttgart SI-Centrum",
+                "100",
+                "Stuttgart SI · CinemaxX · 1 shows"
+              ],
+              [
+                "CinemaxX Bremen",
+                "79",
+                "Bremen · CinemaxX · 1 shows"
+              ],
+              [
+                "CinemaxX Augsburg",
+                "55",
+                "Augsburg · CinemaxX · 1 shows"
+              ],
+              [
+                "CinemaxX Freiburg",
+                "50",
+                "Freiburg · CinemaxX · 1 shows"
+              ],
+              [
+                "CinemaxX München",
+                "45",
+                "München · CinemaxX · 1 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "6:55 pm · 18 Dec"
+      },
+      {
+        "name": "Saudi Arabia",
+        "gross": "$21.6K",
+        "tickets": "1,425",
+        "shows": "47",
+        "cinemas": "12",
+        "city": "Riyadh",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "VOX",
+                "1,425",
+                "100.0% of Saudi Arabia · 47 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top cities by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Riyadh",
+                "889",
+                "62.4% of Saudi Arabia · 29 shows"
+              ],
+              [
+                "Jeddah",
+                "366",
+                "25.7% of Saudi Arabia · 9 shows"
+              ],
+              [
+                "Dammam",
+                "97",
+                "6.8% of Saudi Arabia · 2 shows"
+              ],
+              [
+                "Jubail",
+                "56",
+                "3.9% of Saudi Arabia · 2 shows"
+              ],
+              [
+                "Tabuk",
+                "15",
+                "1.1% of Saudi Arabia · 3 shows"
+              ],
+              [
+                "Hail",
+                "2",
+                "0.1% of Saudi Arabia · 2 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "VOX Al Qasr Mall - Riyadh",
+                "473",
+                "Riyadh · VOX · 10 shows"
+              ],
+              [
+                "VOX Town Square - Jeddah",
+                "295",
+                "Jeddah · VOX · 5 shows"
+              ],
+              [
+                "VOX Sahara Mall - Riyadh",
+                "200",
+                "Riyadh · VOX · 7 shows"
+              ],
+              [
+                "VOX West Avenue Mall - Dammam",
+                "97",
+                "Dammam · VOX · 2 shows"
+              ],
+              [
+                "VOX Atyaf Mall - Riyadh",
+                "83",
+                "Riyadh · VOX · 4 shows"
+              ],
+              [
+                "VOX Jeddah Park - Jeddah",
+                "71",
+                "Jeddah · VOX · 4 shows"
+              ],
+              [
+                "VOX Roshn Front - Riyadh",
+                "62",
+                "Riyadh · VOX · 5 shows"
+              ],
+              [
+                "VOX Jubail Galleria Mall - Jubail",
+                "56",
+                "Jubail · VOX · 2 shows"
+              ],
+              [
+                "VOX Riyadh Park - Riyadh",
+                "43",
+                "Riyadh · VOX · 2 shows"
+              ],
+              [
+                "VOX Century Corner - Riyadh",
+                "28",
+                "Riyadh · VOX · 1 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "9:33 pm · 18 Dec"
+      },
+      {
+        "name": "Oman",
+        "gross": "$14.5K",
+        "tickets": "1,151",
+        "shows": "103",
+        "cinemas": "6",
+        "city": "Oman",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "VOX",
+                "1,151",
+                "100.0% of Oman · 103 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top cities by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Oman",
+                "365",
+                "31.7% of Oman · 34 shows"
+              ],
+              [
+                "City Centre Qurum",
+                "273",
+                "23.7% of Oman · 18 shows"
+              ],
+              [
+                "Mall of Oman",
+                "231",
+                "20.1% of Oman · 8 shows"
+              ],
+              [
+                "City Centre Muscat",
+                "137",
+                "11.9% of Oman · 12 shows"
+              ],
+              [
+                "Muscat Grand Mall",
+                "107",
+                "9.3% of Oman · 11 shows"
+              ],
+              [
+                "City Centre Suhar",
+                "20",
+                "1.7% of Oman · 12 shows"
+              ],
+              [
+                "Nizwa Grand Mall",
+                "18",
+                "1.6% of Oman · 8 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "VOX City Centre Qurum",
+                "273",
+                "City Centre Qurum · VOX · 18 shows"
+              ],
+              [
+                "VOX Mall of Oman",
+                "231",
+                "Mall of Oman · VOX · 8 shows"
+              ],
+              [
+                "VOX City Centre Muscat",
+                "137",
+                "City Centre Muscat · VOX · 12 shows"
+              ],
+              [
+                "VOX City Centre Qurum",
+                "119",
+                "Oman · VOX · 7 shows"
+              ],
+              [
+                "VOX Muscat Grand Mall",
+                "107",
+                "Muscat Grand Mall · VOX · 11 shows"
+              ],
+              [
+                "VOX Muscat Grand Mall",
+                "104",
+                "Oman · VOX · 6 shows"
+              ],
+              [
+                "VOX Mall of Oman",
+                "78",
+                "Oman · VOX · 4 shows"
+              ],
+              [
+                "VOX City Centre Muscat",
+                "50",
+                "Oman · VOX · 4 shows"
+              ],
+              [
+                "VOX City Centre Suhar",
+                "20",
+                "City Centre Suhar · VOX · 12 shows"
+              ],
+              [
+                "VOX Nizwa Grand Mall",
+                "18",
+                "Nizwa Grand Mall · VOX · 8 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "7:58 pm · 18 Dec"
+      },
+      {
+        "name": "Netherlands",
+        "gross": "$13.1K",
+        "tickets": "900",
+        "shows": "8",
+        "cinemas": "7",
+        "city": "Other",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Pathe",
+                "766",
+                "85.1% of Netherlands · 5 shows"
+              ],
+              [
+                "Vue",
+                "134",
+                "14.9% of Netherlands · 3 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Pathé Scheveningen",
+                "199",
+                "Pathé Scheveningen · Pathe · 1 shows"
+              ],
+              [
+                "Pathé Ypenburg",
+                "168",
+                "Pathé Ypenburg · Pathe · 1 shows"
+              ],
+              [
+                "Pathé Arena",
+                "146",
+                "Pathé Arena · Pathe · 1 shows"
+              ],
+              [
+                "Pathé De Kuip",
+                "137",
+                "Pathé De Kuip · Pathe · 1 shows"
+              ],
+              [
+                "Pathé Spuimarkt",
+                "116",
+                "Pathé Spuimarkt · Pathe · 1 shows"
+              ],
+              [
+                "Vue Eindhoven",
+                "79",
+                "Eindhoven · Vue · 2 shows"
+              ],
+              [
+                "Vue Amsterdam",
+                "55",
+                "Amsterdam · Vue · 1 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "9:49 pm · 17 Dec"
+      },
+      {
+        "name": "Qatar",
+        "gross": "$12.1K",
+        "tickets": "978",
+        "shows": "49",
+        "cinemas": "9",
+        "city": "Souq Waqif - Doha",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Novo",
+                "978",
+                "100.0% of Qatar · 49 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top cities by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Souq Waqif - Doha",
+                "254",
+                "26.0% of Qatar · 7 shows"
+              ],
+              [
+                "Msheireb Galleria",
+                "244",
+                "24.9% of Qatar · 4 shows"
+              ],
+              [
+                "Mall of Qatar",
+                "142",
+                "14.5% of Qatar · 7 shows"
+              ],
+              [
+                "Doha Oasis",
+                "120",
+                "12.3% of Qatar · 8 shows"
+              ],
+              [
+                "01 Mall",
+                "76",
+                "7.8% of Qatar · 5 shows"
+              ],
+              [
+                "Tawar Mall",
+                "69",
+                "7.1% of Qatar · 5 shows"
+              ],
+              [
+                "Place Vendome",
+                "38",
+                "3.9% of Qatar · 6 shows"
+              ],
+              [
+                "The Pearl",
+                "24",
+                "2.5% of Qatar · 4 shows"
+              ],
+              [
+                "Centro",
+                "11",
+                "1.1% of Qatar · 3 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Novo Souq Waqif - Doha",
+                "254",
+                "Souq Waqif - Doha · Novo · 7 shows"
+              ],
+              [
+                "Novo Msheireb Galleria",
+                "244",
+                "Msheireb Galleria · Novo · 4 shows"
+              ],
+              [
+                "Novo Mall of Qatar",
+                "142",
+                "Mall of Qatar · Novo · 7 shows"
+              ],
+              [
+                "Novo Doha Oasis",
+                "120",
+                "Doha Oasis · Novo · 8 shows"
+              ],
+              [
+                "Novo 01 Mall",
+                "76",
+                "01 Mall · Novo · 5 shows"
+              ],
+              [
+                "Novo Tawar Mall",
+                "69",
+                "Tawar Mall · Novo · 5 shows"
+              ],
+              [
+                "Novo Place Vendome",
+                "38",
+                "Place Vendome · Novo · 6 shows"
+              ],
+              [
+                "Novo The Pearl",
+                "24",
+                "The Pearl · Novo · 4 shows"
+              ],
+              [
+                "Novo Centro",
+                "11",
+                "Centro · Novo · 3 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "8:03 pm · 18 Dec"
+      },
+      {
+        "name": "Rest of the world",
+        "gross": "$10.0K",
+        "tickets": "786",
+        "shows": "0",
+        "cinemas": "0",
+        "city": "—",
+        "tables": [],
+        "updated": "12:23 am · 18 Dec"
+      },
+      {
+        "name": "New Zealand",
+        "gross": "$6.6K",
+        "tickets": "431",
+        "shows": "61",
+        "cinemas": "9",
+        "city": "New Zealand",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "HOYTS",
+                "431",
+                "100.0% of New Zealand · 61 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "HOYTS Ormiston",
+                "100",
+                "Ormiston, New Zealand · HOYTS · 8 shows"
+              ],
+              [
+                "HOYTS Sylvia Park",
+                "69",
+                "Sylvia Park, New Zealand · HOYTS · 8 shows"
+              ],
+              [
+                "HOYTS Te Awa",
+                "65",
+                "Te Awa, New Zealand · HOYTS · 14 shows"
+              ],
+              [
+                "HOYTS EntX Christchurch",
+                "57",
+                "EntX Christchurch, New Zealand · HOYTS · 1 shows"
+              ],
+              [
+                "HOYTS Botany Downs",
+                "45",
+                "Botany Downs, New Zealand · HOYTS · 6 shows"
+              ],
+              [
+                "HOYTS Wairau Park",
+                "44",
+                "Wairau Park, New Zealand · HOYTS · 5 shows"
+              ],
+              [
+                "HOYTS Riccarton",
+                "33",
+                "Riccarton, New Zealand · HOYTS · 8 shows"
+              ],
+              [
+                "HOYTS METRO BY HOYTS Hamilton",
+                "10",
+                "METRO BY HOYTS Hamilton, New Zealand · HOYTS · 5 shows"
+              ],
+              [
+                "HOYTS Northlands",
+                "8",
+                "Northlands, New Zealand · HOYTS · 6 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "10:36 pm · 18 Dec"
+      },
+      {
+        "name": "Japan",
+        "gross": "$4.5K",
+        "tickets": "183",
+        "shows": "4",
+        "cinemas": "3",
+        "city": "Tokyo Area",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "SPACEBOX",
+                "183",
+                "100.0% of Japan · 4 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top cities by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Tokyo Area",
+                "133",
+                "72.7% of Japan · 2 shows"
+              ],
+              [
+                "Chiba",
+                "33",
+                "18.0% of Japan · 1 shows"
+              ],
+              [
+                "Hyogo",
+                "17",
+                "9.3% of Japan · 1 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "SKIP City",
+                "133",
+                "Tokyo Area · SPACEBOX · 2 shows"
+              ],
+              [
+                "AEON Cinema Ichikawa Myoden",
+                "33",
+                "Chiba · SPACEBOX · 1 shows"
+              ],
+              [
+                "MOVIX Amagasaki",
+                "17",
+                "Hyogo · SPACEBOX · 1 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "11:30 pm · 17 Dec"
+      },
+      {
+        "name": "Ireland",
+        "gross": "$4.4K",
+        "tickets": "341",
+        "shows": "16",
+        "cinemas": "8",
+        "city": "Other",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Vue",
+                "263",
+                "77.1% of Ireland · 10 shows"
+              ],
+              [
+                "Odeon",
+                "78",
+                "22.9% of Ireland · 6 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Vue Dublin (Liffey Valley Shopping Centre)",
+                "260",
+                "Dublin (Liffey Valley Shopping Centre) · Vue · 7 shows"
+              ],
+              [
+                "Blanchardstown",
+                "35",
+                "Blanchardstown · Odeon · 1 shows"
+              ],
+              [
+                "Coolock",
+                "15",
+                "Coolock · Odeon · 1 shows"
+              ],
+              [
+                "Limerick",
+                "13",
+                "Limerick · Odeon · 1 shows"
+              ],
+              [
+                "Charlestown",
+                "7",
+                "Charlestown · Odeon · 1 shows"
+              ],
+              [
+                "Waterford",
+                "5",
+                "Waterford · Odeon · 1 shows"
+              ],
+              [
+                "Vue Limerick",
+                "3",
+                "Limerick · Vue · 3 shows"
+              ],
+              [
+                "Stillorgan",
+                "3",
+                "Stillorgan · Odeon · 1 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "9:05 pm · 17 Dec"
+      },
+      {
+        "name": "Norway",
+        "gross": "$1.6K",
+        "tickets": "75",
+        "shows": "0",
+        "cinemas": "3",
+        "city": "—",
+        "tables": [],
+        "updated": "9:37 pm · 8 Dec"
+      },
+      {
+        "name": "Bahrain",
+        "gross": "$1.1K",
+        "tickets": "104",
+        "shows": "32",
+        "cinemas": "2",
+        "city": "City Centre Bahrain",
+        "tables": [
+          {
+            "title": "Top chains by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "VOX",
+                "104",
+                "100.0% of Bahrain · 32 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top cities by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "City Centre Bahrain",
+                "48",
+                "46.2% of Bahrain · 12 shows"
+              ],
+              [
+                "Bahrain",
+                "37",
+                "35.6% of Bahrain · 8 shows"
+              ],
+              [
+                "VOX Cinemas The Avenues",
+                "19",
+                "18.3% of Bahrain · 12 shows"
+              ]
+            ]
+          },
+          {
+            "title": "Top 10 cinemas by tickets sold",
+            "columns": [
+              "Market",
+              "Tickets",
+              "Details"
+            ],
+            "rows": [
+              [
+                "VOX City Centre Bahrain",
+                "48",
+                "City Centre Bahrain · VOX · 12 shows"
+              ],
+              [
+                "VOX City Centre Bahrain",
+                "23",
+                "Bahrain · VOX · 4 shows"
+              ],
+              [
+                "VOX VOX Cinemas The Avenues",
+                "19",
+                "VOX Cinemas The Avenues · VOX · 12 shows"
+              ],
+              [
+                "VOX Cinemas The Avenues",
+                "14",
+                "Bahrain · VOX · 4 shows"
+              ]
+            ]
+          }
+        ],
+        "updated": "8:00 pm · 18 Dec"
+      }
+    ]
+  }
+}

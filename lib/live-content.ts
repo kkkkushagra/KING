@@ -1,10 +1,12 @@
 import studioSeed from '@/content/studio.json'
+import bookingSeed from '@/content/advance-booking.json'
+import { fetchBookingReport, type BookingReport, type BookingMarket } from '@/lib/advance-booking'
 import { getContent, readNews, readYouTube, readYouTubeSearch } from '@/lib/feeds'
 import type { Artwork } from '@/lib/library'
 import { movie, type Update, type Video } from '@/lib/movie'
 import { fetchStudioGallery } from '@/lib/studio-library'
 
-type FeedItems = { videos?: Video[]; news?: Update[]; studio?: Artwork[] }
+type FeedItems = { videos?: Video[]; news?: Update[]; studio?: Artwork[]; booking?: BookingReport }
 export type FeedRecord = FeedItems & { checkedAt: string }
 export type FeedSource = { key: string; read: () => Promise<FeedItems> }
 
@@ -14,6 +16,10 @@ const regularSources: FeedSource[] = [
   ...movie.channels.map((channel) => ({
     key: 'youtube:' + channel.id,
     read: async () => ({ videos: await readYouTube(channel) }),
+  })),
+  ...(['india', 'overseas'] as const).map((market) => ({
+    key: 'booking:' + market,
+    read: async () => ({ booking: await fetchBookingReport(market) }),
   })),
 ]
 
@@ -52,7 +58,18 @@ export function buildLiveContent(records: FeedRecord[] = []) {
     ...content,
     checkedAt,
     studio: storedStudio(records.find((record) => record.studio)),
+    booking: {
+      india: storedBooking('india', records),
+      overseas: storedBooking('overseas', records),
+    },
   }
+}
+
+function storedBooking(market: BookingMarket, records: FeedRecord[]): BookingReport {
+  const seed: BookingReport = { ...bookingSeed[market], market }
+  const record = records.find((entry) => entry.booking?.market === market)
+  if (!record?.booking || Date.parse(record.booking.updatedAt) < Date.parse(seed.updatedAt)) return seed
+  return { ...record.booking, checkedAt: record.checkedAt }
 }
 
 export function storedStudio(record?: FeedRecord | null): Artwork[] {

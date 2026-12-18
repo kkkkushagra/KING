@@ -4,6 +4,7 @@ import { createContext, useContext, useEffect, useState, type ReactNode } from '
 import { Updates, Watch } from '@/components/film-sections'
 import { Gallery } from '@/components/gallery'
 import { Hero } from '@/components/hero'
+import { AdvanceBooking } from '@/components/advance-booking'
 import type { Artwork } from '@/lib/library'
 import type { LiveContent } from '@/lib/live-content'
 import { filmDate, movie } from '@/lib/movie'
@@ -22,14 +23,23 @@ export function LiveContentProvider({ initial, children }: { initial: LiveConten
       lastRequest = Date.now()
       try {
         const response = await fetch('/api/content', { signal: controller.signal })
-        if (response.ok) setContent(await response.json() as LiveContent)
+        if (response.ok) {
+          const next = await response.json() as LiveContent
+          setContent((previous) => ({
+            ...next,
+            booking: {
+              india: next.booking?.india && Date.parse(next.booking.india.updatedAt) >= Date.parse(previous.booking.india.updatedAt) ? next.booking.india : previous.booking.india,
+              overseas: next.booking?.overseas && Date.parse(next.booking.overseas.updatedAt) >= Date.parse(previous.booking.overseas.updatedAt) ? next.booking.overseas : previous.booking.overseas,
+            },
+          }))
+        }
       } catch {
         // Keep the last content on screen during a network failure.
       }
     }
 
     void update()
-    const interval = setInterval(update, 12 * 60 * 1000)
+    const interval = setInterval(update, 2 * 60 * 1000)
     document.addEventListener('visibilitychange', update)
     return () => {
       controller.abort()
@@ -52,10 +62,11 @@ export function LiveHero() {
 }
 
 export function LiveSections({ artwork, children }: { artwork: Artwork[]; children: ReactNode }) {
-  const { videos, updates, studio } = useContent()
+  const { videos, updates, studio, booking } = useContent()
   return (
     <>
       <Watch videos={videos} />
+      <AdvanceBooking booking={booking} />
       {children}
       <Gallery images={[...artwork, ...studio]} />
       <Updates updates={updates} />

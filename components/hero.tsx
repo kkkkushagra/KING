@@ -162,14 +162,16 @@ export function Hero({ trailerUrl }: { trailerUrl?: string }) {
             )}
           </div>
           <div className="hero-actions">
-            {state === 'showing' ? (
-              movie.ticketUrl ? <a className="button button-primary" href={movie.ticketUrl} target="_blank" rel="noopener noreferrer" data-magnetic><Ticket size={17} aria-hidden /> Book tickets</a>
-                : <>
-                    <button className="button button-outline ticket-status" type="button" disabled aria-describedby="ticket-status"><Ticket size={17} aria-hidden /> Book tickets</button>
-                    <div className="hero-trailer-time" id="ticket-status">Ticket link pending</div>
-                  </>
-            ) : (
-              <a className="button button-primary" href={trailer.href} target={external ? '_blank' : undefined} rel={external ? 'noopener noreferrer' : undefined} data-magnetic>
+            {movie.ticketUrl ? (
+              <a className="button button-primary" href={movie.ticketUrl} target="_blank" rel="noopener noreferrer" data-magnetic><Ticket size={17} aria-hidden /> Book tickets on BookMyShow</a>
+            ) : state === 'showing' && (
+              <>
+                <button className="button button-outline ticket-status" type="button" disabled aria-describedby="ticket-status"><Ticket size={17} aria-hidden /> Book tickets</button>
+                <div className="hero-trailer-time" id="ticket-status">Ticket link pending</div>
+              </>
+            )}
+            {state !== 'showing' && (
+              <a className={'button ' + (movie.ticketUrl ? 'button-outline' : 'button-primary')} href={trailer.href} target={external ? '_blank' : undefined} rel={external ? 'noopener noreferrer' : undefined} data-magnetic>
                 <Play size={15} fill="currentColor" aria-hidden /> {trailer.label}
               </a>
             )}

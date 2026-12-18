@@ -7,7 +7,13 @@ export { DOQueueHandler, DOShardedTagCache } from './.open-next/worker.js'
 
 const cacheKey = (request) => new Request(new URL('/api/content', request.url))
 
-const saveIn = (env) => (key, record) => env.KING_CONTENT.put(key, JSON.stringify(record))
+const saveIn = (env) => async (key, record) => {
+  if (record.booking) {
+    const previous = await env.KING_CONTENT.get(key, 'json')
+    if (previous?.booking && Date.parse(previous.booking.updatedAt) > Date.parse(record.booking.updatedAt)) return
+  }
+  await env.KING_CONTENT.put(key, JSON.stringify(record))
+}
 
 async function serveContent(request, env, context) {
   const key = cacheKey(request)
